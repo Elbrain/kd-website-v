@@ -21,7 +21,10 @@ V2 must be a **completely different visual design with exactly the same content*
    `business.currentAddress`; never mention the old Lee Road premises in live copy. Never
    invent addresses, prices, room specs, testimonials.
 3. The "new gym" photo (`public/images/new-gym.png`) is an owner-supplied AI render —
-   always keep a discreet "Interior visualisation" caption on it.
+   do NOT put an "Interior visualisation" caption on it. The client asked for those captions
+   to be removed (commit `46f35d6`, July 2026), so their absence is intentional, not a bug.
+   Keep the honesty in the alt text instead ("Visualisation of the KD private gym…") and
+   never call it the "new" gym in live copy (rule 2).
 4. British English only. No fitness calculators. Mobile-first, no horizontal overflow.
 5. Header logo: use `public/logo-kd-mark.png` (black, no wordmark) / `logo-kd-mark-white.png`
    (white, for dark surfaces). Client approved: mark only, ~70–80% of nav height, subtle shadow.
