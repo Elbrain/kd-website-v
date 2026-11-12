@@ -35,6 +35,102 @@ export const posts: Post[] = [
    * NEW — November 2026
    * ============================================================ */
   {
+    slug: "blackheath-menopause-personal-trainer",
+    title:
+      "Blackheath Menopause Personal Trainer: Strength Training Through Perimenopause, Menopause and Beyond",
+    metaTitle: "Blackheath Menopause Personal Trainer | Private Studio | KD",
+    metaDescription:
+      "Looking for a menopause personal trainer in Blackheath? Strength-led one-to-one coaching with Karolina in a completely private studio. Free 30-minute intro.",
+    datePublished: "2026-11-12",
+    dateModified: "2026-11-12",
+    readingMinutes: 6,
+    excerpt:
+      "Strength-led one-to-one training for perimenopause, menopause and the years after, in a completely private Blackheath studio: how it works, what to expect and prices.",
+    relatedServiceSlug: "perimenopause-training",
+    sections: [
+      {
+        paragraphs: [
+          "Looking for a menopause personal trainer in Blackheath? KD Personal Training is a completely private studio on Montpelier Vale, three minutes' walk from Blackheath station, founded and led by Karolina, who has coached Blackheath locals one client at a time since 2016. Our programmes cover every stage: the early, confusing years of perimenopause, menopause itself, and your 50s, 60s and beyond.",
+          "This guide explains how we train through all of it: why strength work sits at the centre, how sessions adapt to the weeks when sleep and energy don't cooperate, and what training can and can't do. We are coaches, not clinicians, so for symptoms, diagnosis and treatment your GP comes first, and we work alongside their advice.",
+        ],
+      },
+      {
+        h2: "Perimenopause, menopause and postmenopause: which stage are you in?",
+        paragraphs: [
+          "The words get used interchangeably, but they mean different things. Perimenopause is the transition: the years when hormone levels start to shift and symptoms such as tiredness, poor sleep, mood changes and weight gain around the middle can appear, often while you are still having periods. Menopause itself is a single point: the NHS defines it as 12 months without a period when you are not using hormonal contraception, and says it usually affects women between the ages of 45 and 55, though it can happen earlier. Everything after that is postmenopause.",
+          "You don't need to know exactly where you are to start training. Our [perimenopause training](/perimenopause-training/) programme is named for the transition because that is when many women first notice their old routine has stopped working, but the same strength-led approach continues once your periods have stopped and in the years after. If you're not sure what is behind how you feel, that is a conversation for your GP, and the training fits around whatever the two of you decide.",
+        ],
+      },
+      {
+        h2: "What exercise is best for menopause?",
+        paragraphs: [
+          "There is no single best exercise, and anyone selling one is oversimplifying. What most women benefit from at this stage is a mix, with strength training at the centre. Muscle and bone both tend to become harder to hold on to around menopause, and progressive resistance training is one of the most useful things you can do to build muscle and look after your bone health.",
+          "The old advice to simply eat less and do more cardio often leaves women in midlife tired, without building the muscle they are trying to keep. Cardio still earns its place, in doses that leave you with more energy rather than less. Our [perimenopause training guide](/perimenopause-training-guide/) goes into the reasoning in more depth.",
+        ],
+      },
+      {
+        h2: "What menopause-focused personal training does differently",
+        paragraphs: [
+          "On paper the exercises look familiar: squats, presses, rows and carries. The difference is in how the programme is built and how each session is run.",
+        ],
+        list: [
+          "Strength first: progressive resistance training to build muscle, support your metabolism and help protect bone health, with loads that rise only when your technique is ready.",
+          "The right intensity: hard enough to drive progress, pitched to manage stress rather than add to it.",
+          "Core and pelvic floor: strengthening work built into the programme rather than left as an afterthought. If you have symptoms such as leaking or heaviness, see your GP or a pelvic health physiotherapist first, and we will work alongside their advice.",
+          "Recovery as part of the plan: rest days and easier weeks are programmed, not treated as failure.",
+          "Adjusted on the day: if you slept badly, your joints ache or a hot flush arrives mid-set, the session changes to fit how you actually feel.",
+        ],
+      },
+      {
+        paragraphs: [
+          "None of this is a treatment for menopause symptoms, and we will never promise outcomes. Many women do find that the right training improves their energy, sleep, mood and body composition, and we adjust the plan based on what actually happens for you.",
+        ],
+      },
+      {
+        h2: "What a session looks like at our Blackheath studio",
+        paragraphs: [
+          "It starts with a free 30-minute introductory session: a conversation about how you are actually feeling, your goals and your history, and a gentle look at how you move. You don't need any gym experience. Most of our clients started as complete beginners, and technique is coached from the ground up.",
+          "From there, sessions are one-to-one in [a completely private studio](/what-is-a-private-gym/): no members, no mirrors full of strangers and nobody watching. You warm up with movement work matched to the day's training, then work through your programme with your coach beside you on every set. [The whole studio](/gym/) is yours for the session: squat rack, smith machine, cable pulley system, the Monster G9 rig, assault bike, rower, free weights and kettlebells.",
+          "Most clients train with us one to three times a week, and your programme includes guidance for the days you train on your own. Alongside your training, Karolina writes you a full nutrition plan matched to your goal.",
+        ],
+      },
+      {
+        h2: "Menopause belly and weight gain: an honest answer",
+        paragraphs: [
+          "Weight settling around the middle is one of the most common frustrations of this stage, and it often arrives without any change in how you eat or exercise. No exercise burns fat from one particular place, so we won't sell you a routine that claims to.",
+          "What we can do is work on the things within your control: building and keeping muscle, training consistently at an intensity you can recover from, and matching your food to your goal with a nutrition plan you can keep up for months. Our programme aims for sustainable fat loss without burnout, and we would rather you judged progress by your strength, your energy and how your clothes fit as well as the scales. There is more in our guide to [weight loss personal training in Blackheath](/blackheath-personal-trainer-weight-loss/).",
+        ],
+      },
+      {
+        h2: "After menopause: training in your 50s, 60s and beyond",
+        paragraphs: [
+          "Strength work matters more after menopause, not less. With proper coaching, progressive resistance training is one of the best things you can do for bone density, joint health, balance and independence, and it is not too late to start: many of our over-50s clients hadn't set foot in a gym for decades before their first session.",
+          "Our [Fitness for 50+ programme](/fitness-for-50/) adapts every exercise to your abilities, and our [beginner's guide to strength training over 50](/strength-training-over-50-guide/) covers how to start safely. If you have been diagnosed with osteoporosis or osteopenia, ask your GP or specialist what they are happy for you to do and bring that guidance with you, so we can build the programme around it.",
+        ],
+      },
+      {
+        h2: "HRT, health conditions and when to see your GP first",
+        paragraphs: [
+          "Whether to take HRT is a decision for you and your GP. Training fits alongside either choice, and we don't advise on medication. If you have a health condition or symptoms you haven't had checked, or you haven't exercised in years, speak to your GP before you begin. Tell us about anything relevant at your introductory session and we will plan around it.",
+        ],
+      },
+      {
+        h2: "A female coach and a space of your own",
+        paragraphs: [
+          "Many women find it easier to talk about hot flushes, their pelvic floor or how they feel about their body with a female coach, and easier still when nobody else is in the room. KD is led by Karolina, a degree-qualified personal trainer with over ten years' experience helping Blackheath clients. We have written separately about [training with a female personal trainer in Blackheath](/blackheath-female-personal-trainer/).",
+          "We are not a women-only gym: we coach men, women and couples. But every session is private, so the space is yours while you are in it. If you would rather not start alone, [couples training](/couples-training/) works for any pair, including a friend or sister going through the same thing.",
+        ],
+      },
+      {
+        h2: "Prices and how to start",
+        paragraphs: [
+          "Perimenopause training is £80 for a single session, and a five-session block is £400. Longer blocks bring the price down: £600 for eight (£75 a session) and £700 for ten (£70 a session). All prices are [published on our pricing page](/pricing-plans/).",
+          "The studio is at 35 Montpelier Vale, in the heart of Blackheath Village, with clients coming in from Greenwich, Lewisham, Lee and across south-east London; directions are on our [find us page](/location/). [Book your free 30-minute introductory session](/contact-us/), tell us how you are feeling and what you want to change, and we will show you how we would approach it, with no pressure and no obligation.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "blackheath-female-personal-trainer",
     title: "Blackheath Female Personal Trainer: Private One-to-One Coaching With Karolina",
     metaTitle: "Blackheath Female Personal Trainer, Private Studio | KD",
