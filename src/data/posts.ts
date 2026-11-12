@@ -137,7 +137,7 @@ export const posts: Post[] = [
     metaDescription:
       "Looking for a female personal trainer in Blackheath? One-to-one coaching with Karolina in a completely private studio, plus a full nutrition plan. Free intro.",
     datePublished: "2026-11-02",
-    dateModified: "2026-11-05",
+    dateModified: "2026-11-12",
     readingMinutes: 4,
     excerpt:
       "One-to-one coaching with Karolina in a completely private Blackheath studio: what it involves, perimenopause support, a full nutrition plan and prices.",
@@ -189,7 +189,7 @@ export const posts: Post[] = [
       {
         h2: "Perimenopause, midlife and beyond",
         paragraphs: [
-          "Perimenopause can bring tiredness, weight gain around the middle, poor sleep and mood changes, and the right training can change how you feel. Everyone is different, and for medical concerns, always speak to your GP. Our [perimenopause training](/perimenopause-training/) is strength-led and designed for this stage of life, and our [perimenopause training guide](/perimenopause-training-guide/) explains the background. The programme's aims include:",
+          "Perimenopause can bring tiredness, weight gain around the middle, poor sleep and mood changes, and the right training can change how you feel. Everyone is different, and for medical concerns, always speak to your GP. Our [perimenopause training](/perimenopause-training/) is strength-led and designed for this stage of life, and our [perimenopause training guide](/perimenopause-training-guide/) explains the background. We have also written about [working with a menopause personal trainer in Blackheath](/blackheath-menopause-personal-trainer/). The programme's aims include:",
         ],
         list: [
           "Building muscle and supporting your metabolism.",
@@ -582,7 +582,7 @@ export const posts: Post[] = [
     metaDescription:
       "Looking for a personal trainer for over-50s near Greenwich? A private 1-to-1 studio just up the hill in Blackheath village. Your first 30 minutes are free.",
     datePublished: "2026-10-11",
-    dateModified: "2026-11-05",
+    dateModified: "2026-11-12",
     readingMinutes: 5,
     excerpt:
       "A private studio for Greenwich's over-50s and over-60s, just up the hill in Blackheath village: strength, balance and confidence, with nobody watching.",
@@ -645,7 +645,7 @@ export const posts: Post[] = [
         h2: "For women in midlife: perimenopause, menopause and strength",
         paragraphs: [
           "For many women, the years around 50 overlap with perimenopause or menopause, and the old advice to eat less and do more cardio tends to backfire. Our [perimenopause training](/perimenopause-training/) is strength-led instead: building muscle to support your metabolism, protecting bone health with progressive resistance work, strengthening the core and pelvic floor, and keeping intensity at a level that manages stress rather than adding to it.",
-          "Everyone is different and we'll never promise outcomes, but we will build the plan around how you actually feel from week to week, including the weeks when sleep and energy don't cooperate. For medical concerns, always speak to your GP.",
+          "Everyone is different and we'll never promise outcomes, but we will build the plan around how you actually feel from week to week, including the weeks when sleep and energy don't cooperate. For medical concerns, always speak to your GP. Our guide to [menopause personal training in Blackheath](/blackheath-menopause-personal-trainer/) covers this stage in more detail.",
         ],
       },
       {
@@ -935,9 +935,9 @@ export const posts: Post[] = [
     title: "Stiff, Achy or Moving Badly? What a Movement & Pain Consultation Involves",
     metaTitle: "Movement & Pain Consultation — What to Expect | KD",
     metaDescription:
-      "What actually happens in a Movement & Pain Consultation at our private Blackheath studio — screening, coached exercises and a written programme to take away.",
+      "What happens in a Movement & Pain Consultation at our private Blackheath studio: screening, coached exercises and a written programme to take away.",
     datePublished: "2026-08-07",
-    dateModified: "2026-11-05",
+    dateModified: "2026-11-12",
     readingMinutes: 5,
     excerpt:
       "Ongoing stiffness or discomfort rarely fixes itself — but it often responds well to the right strength and mobility work. Here's exactly what the consultation involves.",
@@ -986,11 +986,11 @@ export const posts: Post[] = [
   {
     slug: "returning-to-exercise-after-injury",
     title: "Returning to Exercise After an Injury: How to Come Back Stronger",
-    metaTitle: "Returning to Exercise After Injury — A Coach's Guide | KD Personal Training",
+    metaTitle: "Returning to Exercise After Injury: A Coach's Guide | KD",
     metaDescription:
-      "How to return to training after an injury without the setbacks: when to start, how to rebuild strength progressively, and how a private studio in Blackheath helps you come back with confidence.",
+      "How to return to training after an injury without the setbacks: when to start, how to rebuild strength progressively, and how a private Blackheath studio helps.",
     datePublished: "2026-07-21",
-    dateModified: "2026-07-21",
+    dateModified: "2026-11-12",
     readingMinutes: 6,
     excerpt:
       "The gap between physiotherapy discharge and full training is where most comebacks stall. Here's how to cross it safely — and come back stronger than before.",
@@ -1067,11 +1067,11 @@ export const posts: Post[] = [
   {
     slug: "strength-training-over-50-guide",
     title: "Strength Training Over 50: A Beginner's Guide to Starting Safely",
-    metaTitle: "Strength Training Over 50 — How to Start Safely | KD Personal Training",
+    metaTitle: "Strength Training Over 50: How to Start Safely | KD",
     metaDescription:
-      "A practical guide to starting strength training in your 50s and 60s: why it matters for bone, muscle and balance, the myths to ignore, and how to begin safely — from a private studio in Blackheath.",
+      "Starting strength training in your 50s and 60s: why it matters for bone, muscle and balance, the myths to ignore and how to begin safely, from Blackheath.",
     datePublished: "2026-06-30",
-    dateModified: "2026-06-30",
+    dateModified: "2026-11-12",
     readingMinutes: 7,
     excerpt:
       "Strength training is one of the most valuable things you can do in your 50s and beyond — and it's never too late to start. Here's how to begin without fear, injury or a crowded gym.",
@@ -1149,11 +1149,11 @@ export const posts: Post[] = [
   {
     slug: "private-gym-vs-commercial-gym",
     title: "Private Gym vs Commercial Gym: Which Actually Gets You Results?",
-    metaTitle: "Private Gym vs Commercial Gym — An Honest Comparison | KD Personal Training",
+    metaTitle: "Private Gym vs Commercial Gym: An Honest Comparison | KD",
     metaDescription:
       "Boutique private studio or big-chain gym? An honest comparison of crowds, coaching and cost — and who each one genuinely suits. From KD in Blackheath.",
     datePublished: "2026-06-09",
-    dateModified: "2026-11-05",
+    dateModified: "2026-11-12",
     readingMinutes: 6,
     excerpt:
       "A commercial gym membership costs less per month — but which option actually delivers results? An honest comparison from a private studio in Blackheath.",
@@ -1238,11 +1238,11 @@ export const posts: Post[] = [
   {
     slug: "choose-personal-trainer-blackheath",
     title: "How to Choose a Personal Trainer in Blackheath: 7 Questions to Ask",
-    metaTitle: "How to Choose a Personal Trainer in Blackheath — 7 Questions | KD",
+    metaTitle: "How to Choose a Personal Trainer in Blackheath | KD",
     metaDescription:
-      "Looking for a personal trainer in Blackheath? Seven questions that separate great coaches from expensive disappointments — trial sessions, programming, reviews, pricing and where you'll actually train.",
+      "Looking for a personal trainer in Blackheath? Seven questions that separate great coaches from expensive disappointments: trials, programming, reviews, price.",
     datePublished: "2026-05-18",
-    dateModified: "2026-11-05",
+    dateModified: "2026-11-12",
     readingMinutes: 6,
     excerpt:
       "Blackheath has no shortage of trainers. These seven questions will tell you within one conversation whether a coach is worth your money — and your next six months.",
@@ -1313,47 +1313,47 @@ export const posts: Post[] = [
   {
     slug: "perimenopause-training-guide",
     title: "Perimenopause Training: How the Right Workout Can Transform Your 40s",
-    metaTitle: "Perimenopause Training Guide — Why Strength Beats Cardio | KD Personal Training",
+    metaTitle: "Perimenopause Training Guide: Why Strength Comes First | KD",
     metaDescription:
-      "Why the workouts that worked in your 30s stop working in perimenopause — and the four training pillars that actually help: heavy strength work, sprint intervals, mobility and recovery.",
+      "Why the workouts that worked in your 30s can stop working in perimenopause, and the four training pillars that help. A guide from our private Blackheath studio.",
     datePublished: "2026-04-27",
-    dateModified: "2026-07-23",
-    readingMinutes: 7,
+    dateModified: "2026-11-12",
+    readingMinutes: 5,
     excerpt:
       "If the workouts that used to keep you lean and energised suddenly aren't working any more — you're not imagining it. Here's what's changed, and what to do about it.",
     relatedServiceSlug: "perimenopause-training",
     sections: [
       {
         paragraphs: [
-          "If you've noticed that the workouts that used to keep you lean and energised in your 30s suddenly aren't working any more — you're not imagining it. Welcome to perimenopause: the seven-to-ten-year transition leading up to menopause, when your hormones begin shifting in ways that fundamentally change how your body responds to training.",
-          "The good news? With the right approach, this can be one of the strongest, most empowered chapters of your life. The wrong approach — usually more cardio, less food and more \"discipline\" — will leave you exhausted, injured and gaining weight despite doing everything you used to do.",
-          "This guide breaks down what's actually happening in your body, why generic gym programmes fail women at this stage, and how a smarter training strategy can help you build strength, protect your bones and feel like yourself again.",
+          "If the workouts that kept you lean and energised in your 30s have suddenly stopped working, you're not imagining it. For many women in their 40s, perimenopause is part of the reason: the transition leading up to menopause, which can last several years, when shifting hormones can change how your body responds to training.",
+          "The good news? With the right approach, this can be one of the strongest, most empowered chapters of your life. The wrong approach — usually more cardio, less food and more \"discipline\" — tends to leave women exhausted and frustrated, despite doing everything they used to do.",
+          "This guide breaks down what tends to change in perimenopause, why generic gym programmes so often fall short for women at this stage, and how a smarter training strategy can help you build strength, look after your bones and feel like yourself again. It's written from the floor of our private studio in Blackheath, where [perimenopause training](/perimenopause-training/) is one of our core programmes. We're coaches, not clinicians: for symptoms and treatment, your GP comes first.",
         ],
       },
       {
         h2: "What's really happening in perimenopause",
         paragraphs: [
-          "Perimenopause typically begins between 38 and 45 and can last anywhere from a few years to over a decade. During this time your ovaries gradually produce less oestrogen and progesterone — but the decline isn't smooth. It's erratic, with sharp spikes and crashes that drive most of the symptoms women experience.",
-          "Here's what those hormonal shifts mean for your body and your training:",
+          "Perimenopause most often begins in a woman's 40s, though it can start earlier. During this time your ovaries gradually produce less oestrogen and progesterone — but the decline isn't smooth. It's erratic, with rises and dips that are behind many of the symptoms women experience. If you're under 45 and your periods have changed, or you're not sure what is behind your symptoms, your GP is the right first stop.",
+          "Here's what those hormonal shifts can mean for your body and your training:",
         ],
         list: [
-          "Muscle mass declines faster. Oestrogen helps maintain lean muscle; as it drops, untrained women can lose muscle at an accelerated rate.",
-          "Bone density decreases. The years around menopause are when women lose the most bone mass of their lives, raising the risk of osteoporosis and fractures.",
-          "Body composition changes. Fat redistributes towards the midsection, even when the number on the scales stays the same.",
-          "Recovery slows down. The workout that took a day to bounce back from at 35 can take three days at 45.",
-          "Sleep, mood and energy fluctuate. Cortisol becomes harder to regulate, which affects everything from stubborn belly fat to motivation.",
+          "Muscle tends to become harder to keep. Falling oestrogen is thought to play a part, and without strength training muscle can be lost more quickly.",
+          "Bone density tends to fall. Bone loss can speed up in the years around menopause, which raises the risk of osteoporosis later in life.",
+          "Body composition can change. Fat tends to shift towards the middle, sometimes even when the number on the scales stays the same.",
+          "Recovery can slow down. A workout you bounced back from in a day in your early 30s can take noticeably longer in your mid-40s.",
+          "Sleep, mood and energy fluctuate. Stress can feel harder to shake off, which affects everything from recovery to motivation.",
         ],
       },
       {
         paragraphs: [
-          "None of this is a problem to solve with willpower. It's a physiological shift that requires a physiological response — and that response is strength training.",
+          "None of this is a problem to solve with willpower. It's a physical shift that calls for a different kind of training — and strength work sits at the centre of it.",
         ],
       },
       {
         h2: "Why most gym programmes fail women in perimenopause",
         paragraphs: [
-          "Walk into any gym and you'll see women in their 40s doing exactly what didn't work for them in their 30s — only harder. More spin classes. Longer runs. Fewer calories. Endless HIIT circuits.",
-          "This approach actively works against perimenopausal physiology. Excessive cardio raises cortisol, which encourages fat storage around the abdomen — the exact problem most women are trying to fix. Under-eating signals scarcity to a body that's already losing muscle, accelerating the loss. And group classes designed for the general population rarely address the needs of a woman whose joints are stiffer, whose recovery is slower and whose hormones are no longer doing the heavy lifting in the background.",
+          "Walk into most gyms and you'll see women in their 40s doing exactly what worked for them in their 30s — only harder. More spin classes. Longer runs. Fewer calories. Endless HIIT circuits.",
+          "This approach tends to work against you at this stage. Piling long, hard cardio on top of a stressful week and poor sleep can leave you more drained than energised, and it does little to build the muscle you are trying to keep. Under-eating makes holding on to that muscle harder still. And group classes designed for the general population rarely address the needs of a woman whose joints are stiffer, whose recovery is slower and whose hormones are no longer doing the heavy lifting in the background.",
           "What this stage needs is precision. Not more effort — better effort.",
         ],
       },
@@ -1364,46 +1364,46 @@ export const posts: Post[] = [
       {
         h3: "1. Heavy strength training",
         paragraphs: [
-          "This is non-negotiable. Lifting heavy — loads that genuinely challenge you in the four-to-eight-rep range — is the single most powerful intervention for women in perimenopause. It builds the muscle that protects your metabolism, signals your bones to stay dense and improves insulin sensitivity. Light weights for high reps will not produce the same effect.",
+          "This is the foundation. Lifting loads that genuinely challenge you, built up gradually and with coached technique, is one of the most useful things you can do in perimenopause. It builds the muscle that supports your metabolism and gives your bones the kind of loading that helps keep them strong. Very light weights that never get harder won't do the same job.",
         ],
       },
       {
-        h3: "2. Sprint intervals — not steady-state cardio",
+        h3: "2. Short sprint intervals, in small doses",
         paragraphs: [
-          "Short, true sprints — 10 to 30 seconds at maximum effort with full recovery in between — stimulate growth hormone and improve cardiovascular health without spiking cortisol the way long-duration cardio does. Two short sessions a week is plenty.",
+          "Short, hard efforts — 10 to 30 seconds on the assault bike or rower, with full recovery in between — train your heart and lungs in a few minutes, without the fatigue that long cardio sessions can pile on. They're scaled to your fitness and added only once the basics are in place, and in our programmes a couple of short sessions a week is usually enough. Walking and other easy cardio still earn their place, and if you have a heart condition, high blood pressure or haven't trained hard in years, check with your GP before any all-out efforts.",
         ],
       },
       {
         h3: "3. Mobility and joint care",
         paragraphs: [
-          "Connective tissue becomes more fragile as oestrogen drops. Dedicated mobility work isn't optional — it's what keeps you training pain-free for the next forty years. That means proper warm-ups, controlled range-of-motion work, and never skipping the parts that feel boring.",
+          "Joints and connective tissue often feel stiffer as oestrogen drops. Dedicated mobility work isn't an optional extra — it helps keep you moving comfortably as the loads go up. That means proper warm-ups, controlled range-of-motion work, and never skipping the parts that feel boring.",
         ],
       },
       {
         h3: "4. Recovery as a training variable",
         paragraphs: [
-          "In your 20s you could out-train bad recovery. In perimenopause, recovery is the work. Sleep, protein (aim for 1.6–2.2g per kilo of bodyweight), stress management and rest days aren't extras — they're what make the training effective.",
+          "In your 20s you could out-train bad recovery. In perimenopause, recovery is the work. Sleep, enough protein, stress management and rest days aren't extras — they're what make the training effective. For our clients, the full nutrition plan Karolina writes covers the food side.",
         ],
       },
       {
         h2: "Why private training makes the difference",
         paragraphs: [
           "Generic programmes are written for the average gym-goer. They don't account for how you slept last night, whether you're dealing with hot flushes or joint pain, or a week where stress is through the roof.",
-          "Private training at this stage of life is genuinely different. It needs a coach who understands the female endocrine system rather than just sets and reps; programming that adapts to how your body shows up on the day; technique coaching that protects your joints as the loads increase; and a space where you're not the only woman over 40 surrounded by 22-year-olds.",
-          "That is exactly what our perimenopause programme here in Blackheath is built around: every session one-to-one, every programme written for your body, your goals and the stage of life you're actually in.",
+          "Good training at this stage looks different. It takes a coach who understands what perimenopause does to training, not just sets and reps; programming that adapts to how your body shows up on the day; technique coaching that looks after your joints as the loads increase; and a space where you're not the only woman over 40 surrounded by 22-year-olds.",
+          "That is exactly what our perimenopause programme here in Blackheath is built around: every session one-to-one, every programme written for your body, your goals and the stage of life you're actually in. Our guide to [working with a menopause personal trainer in Blackheath](/blackheath-menopause-personal-trainer/) explains how sessions run in practice, from perimenopause to the years after.",
         ],
       },
       {
-        h2: "What results actually look like",
+        h2: "What progress can look like",
         paragraphs: [
-          "Women who train intelligently through perimenopause don't just maintain — they often hit physical benchmarks they never reached in their 30s. Stronger lifts. Better posture. Visible muscle definition. Stable energy. Sleep that actually restores. Clothes fitting the way they used to.",
-          "The transformation isn't always fast, but it's reliable — because for the first time, the training matches the body that's actually doing it.",
+          "Women who train consistently through perimenopause can do more than maintain — some end up lifting more than they ever did in their 30s. Many women find the right training improves their energy, sleep, mood and body composition.",
+          "Everyone is different, and we will never promise outcomes or timescales. But progress tends to come more steadily when the training finally matches the body that's doing it. For medical concerns, always speak to your GP.",
         ],
       },
       {
         h2: "Ready to train smarter?",
         paragraphs: [
-          "If you're in your 40s and feel like your body has changed the rules without telling you — it has. We offer private, one-to-one training designed specifically for women navigating perimenopause: no crowded classes, no generic programmes, no guesswork. Your first session includes a full consultation, a movement assessment and a personalised plan — with no commitment beyond that.",
+          "If you're in your 40s and feel as though your body has changed the rules without telling you — you're far from alone. Our [perimenopause training](/perimenopause-training/) is private and one-to-one, designed specifically for women at this stage: no crowded classes, no generic programmes, no guesswork. It starts with a free 30-minute introductory session at our Blackheath studio — a conversation about how you're actually feeling and a gentle look at how you move — with no pressure and no obligation. [Book your free session](/contact-us/).",
         ],
       },
     ],
@@ -1415,11 +1415,11 @@ export const posts: Post[] = [
   {
     slug: "how-to-increase-mental-toughness-and-stay-strong",
     title: "How to Increase Mental Toughness and Stay Strong",
-    metaTitle: "How to Build Mental Toughness for Training | KD Personal Training",
+    metaTitle: "How to Build Mental Toughness for Training | KD",
     metaDescription:
-      "Motivation fades — mental toughness is what keeps you training. Four practical, coach-tested ways to build it: mindset, patience, purpose and the right people around you.",
+      "Motivation fades; mental toughness keeps you training. Four practical, coach-tested ways to build it: mindset, patience, purpose and the right people.",
     datePublished: "2020-02-17",
-    dateModified: "2026-07-23",
+    dateModified: "2026-11-12",
     readingMinutes: 5,
     excerpt:
       "Motivation gets you started; mental toughness keeps you going. Four practical ways to build the resilience that carries you through the weeks when enthusiasm runs out.",
@@ -1470,11 +1470,11 @@ export const posts: Post[] = [
   {
     slug: "break-your-bad-habits",
     title: "5 Bad Habits You Can Break to Help Your Health",
-    metaTitle: "5 Everyday Habits Undermining Your Health — and Fixes | KD Personal Training",
+    metaTitle: "5 Everyday Habits Undermining Your Health, and Fixes | KD",
     metaDescription:
-      "Hydration, sleep, grazing, late eating and total sugar bans — five everyday habits that quietly sabotage your training results, and the realistic fix for each one.",
+      "Hydration, sleep, grazing, late eating and total sugar bans: five everyday habits that quietly sabotage your training results, and a realistic fix for each.",
     datePublished: "2020-02-15",
-    dateModified: "2026-07-23",
+    dateModified: "2026-11-12",
     readingMinutes: 5,
     excerpt:
       "You can train brilliantly twice a week and still be sabotaged by the other 166 hours. Five habits we see undermining results most often — and what to do instead.",
@@ -1527,11 +1527,11 @@ export const posts: Post[] = [
   {
     slug: "10-ways-to-get-better-at-fitness",
     title: "10 Ways to Get Better at Fitness",
-    metaTitle: "10 Practical Ways to Get Better at Fitness | KD Personal Training",
+    metaTitle: "10 Practical Ways to Get Better at Fitness | KD",
     metaDescription:
       "Ten unglamorous, coach-approved habits that actually improve your fitness: real goals, honest tracking, sustainable pace and the right training environment.",
     datePublished: "2020-02-17",
-    dateModified: "2026-07-23",
+    dateModified: "2026-11-12",
     readingMinutes: 5,
     excerpt:
       "Forget transformation-in-a-week promises. These ten practical habits are how people actually get fitter — and stay that way for years.",

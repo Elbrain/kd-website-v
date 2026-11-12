@@ -24,12 +24,15 @@ export function Header() {
             priority
             className="h-[58px] w-auto lg:h-[70px]"
           />
-          {/* Wordmark cropped from the client's own logo (her typeface). */}
+          {/* Wordmark cropped from the client's own logo (her typeface).
+              width/height are the largest rendered size (40px tall), not the
+              1014×182 source — otherwise every page preloads a 1080px-wide
+              variant for a ~220px slot. */}
           <Image
             src="/logo-kd-wordmark-white.png"
             alt=""
-            width={1014}
-            height={182}
+            width={223}
+            height={40}
             priority
             className="h-[26px] w-auto sm:h-[32px] lg:h-[40px]"
           />

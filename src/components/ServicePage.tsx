@@ -24,6 +24,20 @@ export function ServicePage({ slug }: { slug: string }) {
   const faqs = serviceFaqs[slug] ?? [];
   const plan = pricePlans.find((p) => p.serviceSlug === slug);
   const isConsult = Boolean(plan?.oneOff);
+  // Structured-data offers mirror the visible price cards exactly.
+  const offers = plan
+    ? [
+        {
+          name: plan.oneOff ? plan.oneOff.duration : "Single session",
+          price: plan.single,
+          description: plan.note,
+        },
+        ...plan.blocks.map((b) => ({
+          name: `Block of ${b.sessions} sessions`,
+          price: b.price,
+        })),
+      ]
+    : undefined;
   const relatedPosts = posts.filter((p) => p.relatedServiceSlug === slug).slice(0, 3);
   const related = service.related
     .map((r) => services.find((s) => s.slug === r))
@@ -37,6 +51,7 @@ export function ServicePage({ slug }: { slug: string }) {
             name: service.name,
             description: service.metaDescription,
             path: `/${service.slug}/`,
+            offers,
           }),
           ...(faqs.length ? [faqSchema(faqs)] : []),
         ]}

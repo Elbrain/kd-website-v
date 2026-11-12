@@ -62,6 +62,13 @@ export function HeroSlider() {
   }, [paused]);
 
   const slide = slides[index];
+  /* The first slide's headline is the page's real, visible H1 — it is what
+     the server renders and what search engines read. Later slides show a
+     presentational headline, so a visually-hidden copy keeps exactly one
+     stable H1 in the document whichever slide is up. */
+  const isLead = index === 0;
+  const Headline = isLead ? "h1" : "p";
+  const h1Text = slides[0].lines.map((l) => l.text).join(" ");
 
   return (
     <section
@@ -87,36 +94,32 @@ export function HeroSlider() {
       </div>
 
       <div className="relative z-[1] mx-auto flex min-h-[62svh] w-full max-w-7xl items-center px-4 pb-16 pt-12 sm:px-6 lg:min-h-[580px]">
-        {/* Stable, locality-rich H1 for search engines; the visible serif
-            headline below changes per slide and stays presentational. */}
-        <h1 className="sr-only">
-          Personal trainer in Blackheath — KD Personal Training, private fitness studio in
-          Blackheath, London SE3
-        </h1>
+        {!isLead && <h1 className="sr-only">{h1Text}</h1>}
 
         {/* Copy — keyed so entrance animations replay per slide */}
         <div key={index} className="max-w-2xl">
-          <p
+          <Headline
             className="display-caps rise text-[2.3rem] leading-[1.16] text-paper sm:text-5xl lg:text-[3.7rem]"
-            role="heading"
-            aria-level={2}
+            {...(isLead ? {} : { role: "heading", "aria-level": 2 })}
             style={{ ["--rise-delay" as string]: "60ms" }}
           >
+            {/* The trailing space keeps the lines separate words for parsers
+                that read the markup without CSS ("training in", not "trainingin"). */}
             {slide.lines.map((l) =>
               l.accent ? (
                 <span
                   key={l.text}
                   className="display-light block normal-case italic tracking-[0.02em] text-gold"
                 >
-                  {l.text}
+                  {l.text}{" "}
                 </span>
               ) : (
                 <span key={l.text} className="block">
-                  {l.text}
+                  {l.text}{" "}
                 </span>
               ),
             )}
-          </p>
+          </Headline>
           <p
             className="rise mt-5 flex items-center gap-3 text-[0.68rem] uppercase tracking-[0.28em] text-paper/70"
             style={{ ["--rise-delay" as string]: "160ms" }}

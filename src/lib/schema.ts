@@ -4,6 +4,8 @@
  *  - only verified facts enter schema; TODO_CONFIRM values are omitted
  *  - no Article markup on static pages; Article on blog posts only
  *  - no Hotel/Lodging/Product/AggregateRating markup anywhere
+ *  - Offer only on personal-training services, with the published prices
+ *    from src/data/pricing.ts (rooms have no published prices → no Offer)
  *  - FAQPage only for FAQs visibly rendered on that page
  */
 import { business, operationalAddress } from "@/data/business";
@@ -93,6 +95,8 @@ export function serviceSchema(opts: {
   description: string;
   path: string;
   serviceType?: string;
+  /** Published prices only (src/data/pricing.ts) — never estimates. */
+  offers?: { name: string; price: number; description?: string }[];
 }): JsonLd {
   return {
     "@context": "https://schema.org",
@@ -103,6 +107,18 @@ export function serviceSchema(opts: {
     url: `${SITE_URL}${opts.path}`,
     provider: { "@id": ORG_ID },
     areaServed: { "@type": "Place", name: "Blackheath, London" },
+    ...(opts.offers?.length
+      ? {
+          offers: opts.offers.map((o) => ({
+            "@type": "Offer",
+            name: o.name,
+            ...(o.description ? { description: o.description } : {}),
+            price: o.price,
+            priceCurrency: "GBP",
+            url: `${SITE_URL}/pricing-plans/`,
+          })),
+        }
+      : {}),
   };
 }
 
@@ -132,12 +148,13 @@ export function faqSchema(faqs: { q: string; a: string }[]): JsonLd {
   };
 }
 
-export function articleSchema(post: Post): JsonLd {
+export function articleSchema(post: Post, imagePath?: string): JsonLd {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
     description: post.metaDescription,
+    image: [`${SITE_URL}${imagePath ?? "/og-default.png"}`],
     datePublished: post.datePublished,
     dateModified: post.dateModified,
     inLanguage: "en-GB",

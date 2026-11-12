@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ServicePage } from "@/components/ServicePage";
 import { getService } from "@/data/services";
+import { serviceImages } from "@/data/images";
 import { pageMetadata } from "@/lib/seo";
 
 const service = getService("fitness-for-50")!;
@@ -9,6 +10,7 @@ export const metadata: Metadata = pageMetadata({
   title: service.metaTitle,
   description: service.metaDescription,
   path: "/fitness-for-50/",
+  ogImage: serviceImages["fitness-for-50"],
 });
 
 export default function Page() {

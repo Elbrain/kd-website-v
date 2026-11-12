@@ -9,6 +9,10 @@ import type { NextConfig } from "next";
  */
 const nextConfig: NextConfig = {
   trailingSlash: true,
+  images: {
+    // AVIF first (≈20% smaller than WebP), WebP as the fallback.
+    formats: ["image/avif", "image/webp"],
+  },
   async redirects() {
     return [
       // §1 — content move

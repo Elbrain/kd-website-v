@@ -37,7 +37,7 @@ export const images = {
     src: "/images/new-gym.png",
     width: 1672,
     height: 941,
-    alt: "Concept visualisation of the new KD gym — dark equipment, warm accent lighting, mirror wall and dumbbell rack",
+    alt: "Visualisation of the KD private gym — dark equipment, warm accent lighting, mirror wall and dumbbell rack",
     provenance: "concept",
   },
   heroStudio: {

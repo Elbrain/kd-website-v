@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getPost, posts } from "@/data/posts";
+import { getPost, posts, type Post } from "@/data/posts";
 import { getService } from "@/data/services";
 import { serviceImages } from "@/data/images";
 import { business } from "@/data/business";
@@ -36,6 +36,8 @@ export async function generateMetadata({
     title: post.metaTitle,
     description: post.metaDescription,
     path: `/${post.slug}/`,
+    // Share image: the photo of the service the article supports.
+    ogImage: post.relatedServiceSlug ? serviceImages[post.relatedServiceSlug] : undefined,
     type: "article",
     publishedTime: post.datePublished,
     modifiedTime: post.dateModified,
@@ -59,17 +61,35 @@ function withLinks(text: string): React.ReactNode {
   });
 }
 
+/**
+ * Sidebar reading list. Walks the post list as a ring starting just after the
+ * current post, taking up to two articles on the same service first and then
+ * the next ones along. Every post therefore links to different neighbours and
+ * every post is linked from several others — a plain "latest three" list sent
+ * all internal links to the same three articles.
+ */
+function relatedReading(post: Post, count = 3): Post[] {
+  const i = posts.findIndex((p) => p.slug === post.slug);
+  const ring = [...posts.slice(i + 1), ...posts.slice(0, i)];
+  const sameService = ring
+    .filter((p) => p.relatedServiceSlug === post.relatedServiceSlug)
+    .slice(0, 2);
+  const rest = ring.filter((p) => !sameService.includes(p));
+  return [...sameService, ...rest].slice(0, count);
+}
+
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) notFound();
   const related = post.relatedServiceSlug ? getService(post.relatedServiceSlug) : undefined;
   const relatedImg = related ? serviceImages[related.slug] : undefined;
-  const others = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
+  const others = relatedReading(post);
+  const updated = post.dateModified !== post.datePublished;
 
   return (
     <>
-      <SchemaScript schema={articleSchema(post)} />
+      <SchemaScript schema={articleSchema(post, relatedImg?.src)} />
 
       <section className="bg-ink">
         <div className="mx-auto max-w-7xl px-4 pb-16 pt-10 sm:px-6">
@@ -83,6 +103,15 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           <p className="eyebrow mb-4 text-gold">
             <time dateTime={post.datePublished}>{dateFmt.format(new Date(post.datePublished))}</time>{" "}
             · {post.readingMinutes} min read
+            {updated && (
+              <>
+                {" "}
+                · Updated{" "}
+                <time dateTime={post.dateModified}>
+                  {dateFmt.format(new Date(post.dateModified))}
+                </time>
+              </>
+            )}
           </p>
           <h1 className="display max-w-4xl text-2xl text-paper sm:text-4xl">{post.title}</h1>
         </div>
@@ -135,7 +164,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               )}
 
               <div className="border border-line bg-white p-6">
-                <p className="eyebrow text-[0.72rem] text-brass">Latest posts</p>
+                <p className="eyebrow text-[0.72rem] text-brass">Related reading</p>
                 <ul className="mt-3 divide-y divide-line">
                   {others.map((p) => (
                     <li key={p.slug}>
