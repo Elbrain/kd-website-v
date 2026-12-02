@@ -148,8 +148,8 @@ export const images = {
 } satisfies Record<string, SiteImage>;
 
 /**
- * The gym at 35 Montpelier Vale — owner-supplied photos (Dec 2026). Order is
- * the gallery order on /gym/.
+ * The gym at 35 Montpelier Vale — owner-supplied photos (Dec 2026). The
+ * /gym/ gallery and the home hero pick from these (see gymGallery).
  */
 export const gymPhotos = {
   wide: {
@@ -202,7 +202,15 @@ export const gymPhotos = {
   },
 } satisfies Record<string, GymPhoto>;
 
-export const gymGallery: GymPhoto[] = Object.values(gymPhotos);
+/** /gym/ gallery. The warm evening shot repeats the same views, so it is
+ *  kept for the home hero only. */
+export const gymGallery: GymPhoto[] = [
+  gymPhotos.wide,
+  gymPhotos.rig,
+  gymPhotos.fullLength,
+  gymPhotos.cardio,
+  gymPhotos.overview,
+];
 
 /** Photo per service page hero. */
 export const serviceImages: Record<string, SiteImage> = {
