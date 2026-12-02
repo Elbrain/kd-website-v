@@ -1,7 +1,7 @@
 /**
- * Published pricing — carried over from the live site (pricing page,
- * last modified April 2026). Re-verify with the owner before launch and
- * again before the new premises opens (TODO_CONFIRM_PRICING_AT_NEW_SITE).
+ * Published pricing — confirmed by the owner on 1 December 2026, when the
+ * studio at 35 Montpelier Vale opened (replaces the April 2026 price list).
+ * Prices also appear in prose in faqs.ts and posts.ts — update those too.
  */
 
 export interface PricePlan {
@@ -25,34 +25,34 @@ export const pricePlans: PricePlan[] = [
     serviceSlug: "1-to-1-training",
     serviceName: "1 to 1 Training",
     unitLabel: "per session",
-    single: 80,
+    single: 85,
     blocks: [
-      { sessions: 5, price: 400 },
-      { sessions: 8, price: 600 },
-      { sessions: 10, price: 700 },
+      { sessions: 5, price: 425 },
+      { sessions: 8, price: 640 },
+      { sessions: 10, price: 750 },
     ],
   },
   {
     serviceSlug: "couples-training",
     serviceName: "Couples Training",
     unitLabel: "per session (for two)",
-    single: 100,
+    single: 105,
     blocks: [
-      { sessions: 5, price: 500 },
-      { sessions: 8, price: 760 },
-      { sessions: 10, price: 900 },
+      { sessions: 5, price: 525 },
+      { sessions: 8, price: 800 },
+      { sessions: 10, price: 950 },
     ],
-    note: "Price covers both of you — from £45 each per session on a 10-session block.",
+    note: "Price covers both of you — from £47.50 each per session on a 10-session block.",
   },
   {
     serviceSlug: "sport-rehabilitation",
     serviceName: "Sport Rehabilitation",
     unitLabel: "per session",
-    single: 80,
+    single: 85,
     blocks: [
-      { sessions: 5, price: 400 },
-      { sessions: 8, price: 600 },
-      { sessions: 10, price: 700 },
+      { sessions: 5, price: 425 },
+      { sessions: 8, price: 640 },
+      { sessions: 10, price: 750 },
     ],
   },
   {
@@ -73,22 +73,22 @@ export const pricePlans: PricePlan[] = [
     serviceSlug: "fitness-for-50",
     serviceName: "Fitness for 50+",
     unitLabel: "per session",
-    single: 80,
+    single: 85,
     blocks: [
-      { sessions: 5, price: 400 },
-      { sessions: 8, price: 600 },
-      { sessions: 10, price: 700 },
+      { sessions: 5, price: 425 },
+      { sessions: 8, price: 640 },
+      { sessions: 10, price: 750 },
     ],
   },
   {
     serviceSlug: "perimenopause-training",
     serviceName: "Perimenopause Training",
     unitLabel: "per session",
-    single: 80,
+    single: 85,
     blocks: [
-      { sessions: 5, price: 400 },
-      { sessions: 8, price: 600 },
-      { sessions: 10, price: 700 },
+      { sessions: 5, price: 425 },
+      { sessions: 8, price: 640 },
+      { sessions: 10, price: 750 },
     ],
   },
 ];

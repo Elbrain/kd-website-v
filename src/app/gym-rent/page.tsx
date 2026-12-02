@@ -126,9 +126,9 @@ export default function GymRentPage() {
                 for your clients.
               </p>
               <p className="mt-4 text-stone">
-                Are you a therapist or practitioner rather than a PT? Our building also offers dedicated{" "}
+                Are you a physio, massage or beauty therapist rather than a PT? Our building also offers dedicated{" "}
                 <Link href="/rooms-to-rent/" className="text-brass underline">
-                  treatment and office rooms to rent
+                  treatment and beauty rooms to rent
                 </Link>
                 .
               </p>

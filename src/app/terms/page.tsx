@@ -5,13 +5,14 @@ import { LegalPage } from "@/components/LegalPage";
 
 export const metadata: Metadata = pageMetadata({
   title: "Terms of Use — KD Personal Training",
-  description: "Terms of use for the KD Personal Training website.",
+  description:
+    "Terms of use for the KD Personal Training website: pricing, bookings, health guidance and how we handle the information on this site.",
   path: "/terms/",
 });
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Terms of Use" updated="July 2026" crumbPath="/terms/">
+    <LegalPage title="Terms of Use" updated="December 2026" crumbPath="/terms/">
       <p>
         This website is operated by {business.legalName}, an established personal training
         business in Blackheath, London. By using the site you accept these terms.
@@ -20,9 +21,10 @@ export default function TermsPage() {
       <p>
         Content on this site is provided for general information about our services. While we
         keep it accurate and up to date, details such as pricing and availability may change —
-        the price confirmed with you when you book is the price that applies. Where information
-        about our new premises is described as &ldquo;to be confirmed&rdquo;, it is indicative
-        and does not form an offer.
+        the price confirmed with you when you book is the price that applies. Where details
+        (for example room specifications or rents) are marked &ldquo;on request&rdquo; or &ldquo;on
+        application&rdquo;, they are confirmed individually when you enquire, and nothing on
+        this website forms an offer.
       </p>
       <h2>Not medical advice</h2>
       <p>

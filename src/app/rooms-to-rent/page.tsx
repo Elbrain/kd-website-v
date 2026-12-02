@@ -6,28 +6,27 @@ import { pageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SchemaScript } from "@/components/SchemaScript";
 import { faqSchema, serviceSchema } from "@/lib/schema";
-import { BlueprintPanel, FaqList, SectionHeading, Tbc } from "@/components/ui";
+import { FaqList, SectionHeading } from "@/components/ui";
+import { RoomPlan } from "@/components/RoomPlan";
 import { Reveal } from "@/components/Reveal";
 import { RoomCard } from "@/components/RoomCard";
 import { EnquiryForm } from "@/components/EnquiryForm";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Treatment & Professional Rooms to Rent in Blackheath | KD",
+  title: "Treatment & Beauty Rooms to Rent in Blackheath | KD",
   description:
-    "Private treatment, therapy and office rooms to rent in Blackheath, London. Enquire about availability and arrange a viewing.",
+    "Three private rooms to rent in Blackheath for physios, massage and beauty therapists: 12.6–16 m², natural light, full-time, competitive rent.",
   path: "/rooms-to-rent/",
   noindex: !roomsIndexable,
 });
 
 const idealTenants = [
-  "Physiotherapists & sports therapists",
-  "Massage therapists",
+  "Physiotherapists",
+  "Sports & massage therapists",
+  "Beauty therapists",
   "Osteopaths & chiropractors",
-  "Nutritionists & dietitians",
-  "Counsellors & psychotherapists",
-  "Coaches & consultants",
-  "Beauty & wellness practitioners (room-spec dependent)",
-  "Small professional businesses & independent professionals",
+  "Holistic & wellness therapists",
+  "A quiet private office (Room C)",
 ];
 
 export default function RoomsToRentPage() {
@@ -41,10 +40,10 @@ export default function RoomsToRentPage() {
       <SchemaScript
         schema={[
           serviceSchema({
-            name: "Treatment and Professional Rooms to Rent",
+            name: "Treatment and Beauty Rooms to Rent",
             serviceType: "Room rental",
             description:
-              "Private treatment, therapy and office rooms to rent in Blackheath, London for independent practitioners and professional users.",
+              "Private treatment, massage and beauty rooms to rent full-time in Blackheath, London — for physiotherapists, massage therapists, beauty therapists and other practitioners.",
             path: "/rooms-to-rent/",
           }),
           faqSchema(answered),
@@ -57,14 +56,14 @@ export default function RoomsToRentPage() {
           <Breadcrumbs crumbs={[{ name: "Rooms to Rent", path: "/rooms-to-rent/" }]} />
           <div className="grid items-center gap-10 lg:grid-cols-2">
             <div>
-              <p className="eyebrow mb-4 text-euca">For practitioners &amp; professionals · Blackheath</p>
+              <p className="eyebrow mb-4 text-euca">For physios, massage &amp; beauty therapists · Blackheath</p>
               <h1 className="display max-w-2xl text-3xl text-ink sm:text-[2.4rem]">
-                Treatment &amp; professional rooms to rent in Blackheath
+                Treatment &amp; beauty rooms to rent in Blackheath
               </h1>
               <p className="mt-5 text-lg text-stone">
-                Our building brings together a private gym and a selection of clean,
-                private professional rooms — for independent practitioners and selected office
-                users who want a credible base in Blackheath, moments from the station.
+                Three clean, private rooms inside our Blackheath building, let full-time at
+                competitive rents — ideal for physiotherapists, massage therapists and beauty
+                therapists who want a professional base of their own, moments from the station.
               </p>
               <div className="mt-7 flex flex-wrap gap-4">
                 <a href="#rooms-enquiry" className="btn btn-euca">
@@ -79,11 +78,7 @@ export default function RoomsToRentPage() {
               </div>
             </div>
             <Reveal delay={140}>
-              <BlueprintPanel
-                label="Architectural plan sketch of a professional room — our rooms will be photographed on completion"
-                caption="Plan sketch — real photography after fit-out"
-                className="aspect-[4/3] w-full"
-              />
+              <RoomPlan rooms={rooms} />
             </Reveal>
           </div>
         </div>
@@ -142,11 +137,11 @@ export default function RoomsToRentPage() {
       {/* Rooms */}
       <section className="bg-white">
         <div className="mx-auto max-w-7xl border-y border-line px-4 py-16 sm:px-6">
-          <SectionHeading eyebrow="The rooms" title="Room types" />
+          <SectionHeading eyebrow="The rooms" title="Three private rooms, ready now" />
           <p className="-mt-4 mb-8 max-w-3xl text-stone">
-            Final room count, sizes and specifications are being confirmed as fit-out progresses —
-            the listings below are indicative. Enquire to check current availability and arrange
-            a viewing.
+            Two rooms on the ground floor and one on the first floor, all with natural light and
+            all let full-time — so the room is yours alone, never shared on a rota. Enquire to
+            check availability and arrange a viewing.
           </p>
           <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
             {rooms.map((r) => (
@@ -171,7 +166,7 @@ export default function RoomsToRentPage() {
         {plannedAmenities.length > 0 && (
           <>
             <p className="mb-3 mt-8 flex items-center gap-3 font-medium text-ink">
-              Planned <Tbc>being confirmed</Tbc>
+              Ask us about
             </p>
             <ul className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
               {plannedAmenities.map((a) => (
@@ -183,22 +178,24 @@ export default function RoomsToRentPage() {
           </>
         )}
         <p className="mt-6 max-w-3xl text-sm text-stone">
-          We publish amenities only once they are confirmed for the final building specification —
-          anything listed as planned is under review, not promised.
+          What&apos;s included depends on the room and the agreement, so we confirm these
+          individually rather than promise them up front — ask in your enquiry or at a viewing.
         </p>
       </section>
 
       {/* Rental options */}
       <section className="bg-sand">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
-          <SectionHeading eyebrow="Flexibility" title="Rental options" />
+          <SectionHeading eyebrow="Terms" title="Full-time rooms at competitive rates" />
           <p className="max-w-3xl text-stone">
-            We expect to support a range of arrangements — hourly and half-day use for
-            practitioners with a visiting caseload, fixed weekly slots for regular clinics, and
-            part-time or full-time rooms (including office licences) for those who want a
-            permanent base. Exactly which models are offered, and at what rates, depends on the
-            room: <strong className="text-ink">pricing is on application</strong> — we confirm
-            options and rates directly when you enquire.
+            Every room is let on a full-time basis only: the room is yours, set up the way you
+            work, with no rota and no sharing. Rents are competitive for Blackheath and{" "}
+            <strong className="text-ink">quoted on application</strong> — we confirm terms and
+            rates directly when you enquire. Personal trainers who need hourly space can{" "}
+            <Link href="/gym-rent/" className="text-euca underline">
+              hire the private gym by the hour
+            </Link>{" "}
+            instead.
           </p>
           <div className="mt-6">
             <a href="#rooms-enquiry" className="btn btn-euca">
@@ -215,8 +212,8 @@ export default function RoomsToRentPage() {
         {askUs.length > 0 && (
           <div className="mt-8">
             <p className="font-medium text-ink">
-              Also on your mind? These depend on the final building specification — ask and
-              we&apos;ll give you a straight answer as details are confirmed:
+              Also on your mind? These depend on the room and the agreement — ask and
+              we&apos;ll give you a straight answer:
             </p>
             <ul className="mt-3 grid gap-x-8 gap-y-1.5 text-stone sm:grid-cols-2">
               {askUs.map((f) => (

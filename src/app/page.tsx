@@ -7,7 +7,9 @@ import { images, serviceImages } from "@/data/images";
 import { pageMetadata } from "@/lib/seo";
 import { HeroSlider } from "@/components/HeroSlider";
 import { Reveal } from "@/components/Reveal";
-import { BlueprintPanel, SectionHeading } from "@/components/ui";
+import { SectionHeading } from "@/components/ui";
+import { RoomPlan } from "@/components/RoomPlan";
+import { rooms } from "@/data/rooms";
 
 export const metadata: Metadata = pageMetadata({
   title: "Personal Trainer in Blackheath | KD Personal Training",
@@ -142,8 +144,8 @@ export default function HomePage() {
             </h2>
             <p className="mt-3 text-[0.85rem] leading-relaxed text-mist">
               No members, no crowds, no queues for equipment. When you train at KD, the whole
-              floor is yours: a fully kitted-out private gym in Blackheath, with professional
-              treatment and office rooms alongside it.
+              floor is yours: a fully kitted-out private gym in Blackheath, with private
+              treatment and beauty rooms alongside it.
             </p>
             <div className="mt-5">
               <Link href="/gym/" className="btn btn-outline-light px-4 py-3 text-[0.66rem]">
@@ -336,11 +338,7 @@ export default function HomePage() {
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <Reveal className="order-last lg:order-first">
               <div className="relative max-w-lg">
-                <BlueprintPanel
-                  label="Architectural plan sketch of a professional room — our rooms will be photographed on completion"
-                  caption="Plan sketch — real photography after fit-out"
-                  className="relative aspect-[4/3] w-full border border-euca/20"
-                />
+                <RoomPlan rooms={rooms} className="relative" />
                 <span
                   aria-hidden
                   className="absolute -bottom-3 -left-3 -z-[1] h-full w-full border border-euca/30"
@@ -349,15 +347,15 @@ export default function HomePage() {
             </Reveal>
             <Reveal delay={120}>
               <p className="eyebrow eyebrow-rule mb-4 text-euca">
-                For practitioners &amp; professionals
+                For physios, massage &amp; beauty therapists
               </p>
               <h2 className="display text-2xl text-ink sm:text-3xl">
-                Looking for a professional treatment or office room?
+                Looking for a treatment or beauty room in Blackheath?
               </h2>
               <p className="mt-4 text-[0.92rem] leading-relaxed text-stone">
-                Alongside the gym, our building offers private treatment, therapy and office
-                rooms to rent — a clean, professional base in Blackheath for independent
-                practitioners and selected professional users.
+                Alongside the gym, our building has three private rooms to rent full-time —
+                ideal for physiotherapists, massage therapists and beauty therapists who want a
+                clean, professional base in Blackheath at a competitive rent.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-6">
                 <Link href="/rooms-to-rent/" className="btn btn-euca">

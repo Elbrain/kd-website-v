@@ -2,6 +2,7 @@ import { business } from "@/data/business";
 import { services } from "@/data/services";
 import { posts } from "@/data/posts";
 import { pricePlans, currency } from "@/data/pricing";
+import { rooms } from "@/data/rooms";
 import { SITE_URL } from "@/lib/seo";
 
 /**
@@ -26,7 +27,7 @@ export function GET() {
 
 > Established private personal training studio in Blackheath, London SE3 (since ${business.foundingYear}).
 > Completely private: one client (or couple) and one coach per session — no members, no crowds.
-> The building also offers professional treatment and office rooms to rent.
+> The building also has three private treatment and beauty rooms to rent full-time — for physiotherapists, massage and beauty therapists.
 
 ## Key facts
 - Address: ${business.currentAddress.display} — in Blackheath Village; nearest station: ${business.nearestStation}
@@ -47,10 +48,11 @@ ${priceLines}
 Full details: [Pricing](${SITE_URL}/pricing-plans/)
 
 ## Rooms to rent
-Private treatment, therapy and office rooms inside the building, for independent
-practitioners (physiotherapists, sports and massage therapists, osteopaths, nutritionists,
-counsellors, coaches) and selected professional office users. Suitability subject to approval;
-pricing on application.
+Three private rooms inside the building, mainly let to physiotherapists, sports and massage
+therapists and beauty therapists (they also suit osteopaths, chiropractors and other hands-on
+practitioners; Room C also works as a quiet office). All rooms have natural light and are let
+full-time only, at competitive rents quoted on application. Suitability subject to approval.
+${rooms.map((r) => `- ${r.name}: ${r.sizeSqm} m², ${r.floor.toLowerCase()}, ${r.status === "let" ? "currently let" : "available now"}`).join("\n")}
 - [Rooms overview](${SITE_URL}/rooms-to-rent/)
 - [Treatment rooms](${SITE_URL}/rooms-to-rent/treatment-rooms/)
 - [Office rooms](${SITE_URL}/rooms-to-rent/office-rooms/)

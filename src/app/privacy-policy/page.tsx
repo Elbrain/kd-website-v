@@ -5,7 +5,8 @@ import { LegalPage } from "@/components/LegalPage";
 
 export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy — KD Personal Training",
-  description: "How KD Personal Training LTD collects, uses and protects your personal data.",
+  description:
+    "How KD Personal Training LTD collects, uses and protects your personal data when you enquire, book sessions or rent a room.",
   path: "/privacy-policy/",
 });
 

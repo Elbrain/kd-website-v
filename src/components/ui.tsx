@@ -158,8 +158,8 @@ export function FaqList({ faqs }: { faqs: { q: string; a: string }[] }) {
   );
 }
 
-/** Visible, honest "to be confirmed" chip for placeholder facts. */
-export function Tbc({ children = "To be confirmed" }: { children?: React.ReactNode }) {
+/** Visible, honest chip for details we give on enquiry rather than publish. */
+export function Tbc({ children = "On request" }: { children?: React.ReactNode }) {
   return (
     <span className="inline-flex items-center gap-1.5 border border-dashed border-stone/50 px-2 py-0.5 text-[0.8rem] uppercase tracking-wide text-stone">
       {children}

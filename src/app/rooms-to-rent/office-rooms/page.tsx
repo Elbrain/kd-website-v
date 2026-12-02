@@ -1,19 +1,20 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 
-import { rooms, roomsIndexable } from "@/data/rooms";
+import { officeRooms as listOfficeRooms, roomsIndexable } from "@/data/rooms";
 import { pageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SchemaScript } from "@/components/SchemaScript";
 import { faqSchema, serviceSchema } from "@/lib/schema";
-import { BlueprintPanel, FaqList, SectionHeading, Tbc } from "@/components/ui";
+import { FaqList, SectionHeading, Tbc } from "@/components/ui";
+import { RoomPlan } from "@/components/RoomPlan";
 import { RoomCard } from "@/components/RoomCard";
 import { EnquiryForm } from "@/components/EnquiryForm";
 
 export const metadata: Metadata = pageMetadata({
   title: "Small Office Rooms to Rent in Blackheath | Private & Flexible",
   description:
-    "Private office rooms to rent in Blackheath — quiet, presentable, your own lockable room, not coworking. Enquire about availability.",
+    "A 15 m² private office room to rent in Blackheath: first floor, natural light, let full-time — your own lockable room, not coworking.",
   path: "/rooms-to-rent/office-rooms/",
   noindex: !roomsIndexable,
 });
@@ -25,20 +26,20 @@ const answeredFaqs = [
   },
   {
     q: "Can I meet clients in the room?",
-    a: "The rooms are intended to be presentable enough for client meetings, subject to the final specification and your agreement terms. Tell us how often you'd host visitors and we'll advise which room suits.",
+    a: "Yes, within your agreement terms: it's a private, presentable room with natural light. Tell us how often you'd host visitors and we'll talk it through.",
   },
   {
     q: "What's included in the rent?",
-    a: "Inclusions (utilities, internet, cleaning of shared areas and so on) are being finalised alongside the building specification. We'll set out exactly what's included, in writing, before you commit.",
+    a: "Rents are competitive for Blackheath and quoted on application. Inclusions such as utilities, internet and cleaning of shared areas are set out in writing in your agreement before you commit.",
   },
   {
     q: "What agreement will I sign?",
-    a: "Office rooms are expected to be offered on a simple licence agreement rather than a commercial lease — the final form is shared with you when you enquire.",
+    a: "The room is let full-time. We share the agreement and its terms with you in full when you enquire, before you commit to anything.",
   },
 ];
 
 export default function OfficeRoomsPage() {
-  const officeRooms = rooms.filter((r) => r.type === "office");
+  const officeRooms = listOfficeRooms();
   return (
     <>
       <SchemaScript
@@ -76,15 +77,11 @@ export default function OfficeRoomsPage() {
               </p>
               <div className="mt-7">
                 <a href="#rooms-enquiry" className="btn btn-euca">
-                  Register interest
+                  Check availability / book a viewing
                 </a>
               </div>
             </div>
-            <BlueprintPanel
-              label="Architectural plan sketch of a private office room — our rooms will be photographed once the premises is complete"
-              caption="Plan sketch — real photography after fit-out"
-              className="aspect-[4/3] w-full"
-            />
+            <RoomPlan rooms={officeRooms} />
           </div>
         </div>
       </section>
@@ -113,10 +110,10 @@ export default function OfficeRoomsPage() {
             </p>
           </div>
           <div>
-            <SectionHeading eyebrow="Being confirmed" title="Practical details" />
+            <SectionHeading eyebrow="Ask us" title="Practical details" />
             <p className="text-stone">
-              Specifics are confirmed as the building completes — ask about any of these in your
-              enquiry:
+              These vary from room to room — ask about any of them in your enquiry, or see for
+              yourself at a viewing:
             </p>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">
               {[
@@ -130,7 +127,7 @@ export default function OfficeRoomsPage() {
                 "Licence terms & notice periods",
               ].map((i) => (
                 <li key={i} className="flex items-center justify-between gap-2 border border-dashed border-line bg-paper px-3.5 py-2.5 text-stone">
-                  {i} <Tbc>TBC</Tbc>
+                  {i} <Tbc />
                 </li>
               ))}
             </ul>

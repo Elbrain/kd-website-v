@@ -5,7 +5,8 @@ import { LegalPage } from "@/components/LegalPage";
 
 export const metadata: Metadata = pageMetadata({
   title: "Cookie Policy — KD Personal Training",
-  description: "How the KD Personal Training website uses cookies.",
+  description:
+    "How the KD Personal Training website uses cookies, what each one does and how you can control or remove them in your browser.",
   path: "/cookie-policy/",
 });
 

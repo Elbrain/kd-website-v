@@ -1,19 +1,20 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 
-import { rooms, roomsIndexable } from "@/data/rooms";
+import { roomsIndexable, treatmentRooms as listTreatmentRooms } from "@/data/rooms";
 import { pageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SchemaScript } from "@/components/SchemaScript";
 import { faqSchema, serviceSchema } from "@/lib/schema";
-import { BlueprintPanel, FaqList, SectionHeading, Tbc } from "@/components/ui";
+import { FaqList, SectionHeading, Tbc } from "@/components/ui";
+import { RoomPlan } from "@/components/RoomPlan";
 import { RoomCard } from "@/components/RoomCard";
 import { EnquiryForm } from "@/components/EnquiryForm";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Therapy & Treatment Rooms to Rent in Blackheath | KD",
+  title: "Physio, Massage & Beauty Rooms to Rent in Blackheath | KD",
   description:
-    "Private therapy and treatment rooms to rent in Blackheath — suited to physiotherapy, sports therapy and massage. Enquire about viewings.",
+    "Physio, massage and beauty rooms to rent in Blackheath: private, natural light, let full-time at competitive rents. Ground- and first-floor rooms.",
   path: "/rooms-to-rent/treatment-rooms/",
   noindex: !roomsIndexable,
 });
@@ -21,15 +22,15 @@ export const metadata: Metadata = pageMetadata({
 const answeredFaqs = [
   {
     q: "Which treatments are the rooms suitable for?",
-    a: "The rooms are designed for hands-on and consultative practice — physiotherapy, sports therapy, massage, osteopathy, nutrition consultations and talking therapies. Suitability depends on your specific requirements (couch space, water access, sound privacy), so tell us what you practise and we'll match you to the right room.",
+    a: "The rooms are mainly used for physiotherapy, sports and massage therapy and beauty treatments, and they also suit osteopathy, chiropractic and other hands-on wellness work. Suitability depends on your specific requirements (couch space, water access, sound privacy), so tell us what you practise and we'll match you to the right room.",
   },
   {
     q: "How will my clients arrive for appointments?",
-    a: "Clients will arrive through the main entrance, separate from gym traffic, with a waiting arrangement being finalised as part of the building specification. The arrival experience is designed to feel professional and calm — this is a practitioner building, not a gym corridor.",
+    a: "Clients come in through the building's main entrance, three minutes' walk from Blackheath station. Ask about waiting arrangements for your clients when you view — we'll show you exactly how arrivals work.",
   },
   {
-    q: "How flexible are the arrangements?",
-    a: "We expect to offer options from regular weekly clinic slots through to part-time and full-time room use. Which models are offered, and pricing, are confirmed directly when you enquire.",
+    q: "Can I rent a room part-time or by the hour?",
+    a: "No. Every room is let full-time only, so it's yours alone and set up the way you work. Rents are competitive for Blackheath and quoted on application.",
   },
   {
     q: "How do I arrange a viewing?",
@@ -38,7 +39,7 @@ const answeredFaqs = [
 ];
 
 export default function TreatmentRoomsPage() {
-  const treatmentRooms = rooms.filter((r) => r.type === "treatment");
+  const treatmentRooms = listTreatmentRooms();
   return (
     <>
       <SchemaScript
@@ -47,7 +48,7 @@ export default function TreatmentRoomsPage() {
             name: "Treatment Rooms to Rent",
             serviceType: "Treatment room rental",
             description:
-              "Private treatment and therapy rooms to rent in Blackheath, London for physiotherapists, sports therapists, massage therapists and other practitioners.",
+              "Private physio, massage and beauty treatment rooms to rent full-time in Blackheath, London for physiotherapists, massage therapists, beauty therapists and other practitioners.",
             path: "/rooms-to-rent/treatment-rooms/",
           }),
           faqSchema(answeredFaqs),
@@ -64,15 +65,15 @@ export default function TreatmentRoomsPage() {
           />
           <div className="grid items-center gap-10 lg:grid-cols-2">
             <div>
-              <p className="eyebrow mb-4 text-euca">For practitioners · Blackheath</p>
+              <p className="eyebrow mb-4 text-euca">For physios, massage &amp; beauty therapists</p>
               <h1 className="display max-w-2xl text-3xl text-ink sm:text-[2.4rem]">
-                Therapy &amp; treatment rooms to rent in Blackheath
+                Physio, massage &amp; beauty rooms to rent in Blackheath
               </h1>
               <p className="mt-5 text-lg text-stone">
-                Clean, private, professional rooms for physiotherapists, sports therapists,
-                massage therapists, osteopaths and talking-therapy practitioners — inside a
-                modern building anchored by an established fitness business, minutes from
-                Blackheath station.
+                Clean, private, professional rooms for physiotherapists, sports and massage
+                therapists, beauty therapists and other hands-on practitioners — let full-time at
+                competitive rents, inside a modern building anchored by an established fitness
+                business, minutes from Blackheath station.
               </p>
               <div className="mt-7">
                 <a href="#rooms-enquiry" className="btn btn-euca">
@@ -80,11 +81,7 @@ export default function TreatmentRoomsPage() {
                 </a>
               </div>
             </div>
-            <BlueprintPanel
-              label="Architectural plan sketch of a treatment room — our rooms will be photographed once the premises is complete"
-              caption="Plan sketch — real photography after fit-out"
-              className="aspect-[4/3] w-full"
-            />
+            <RoomPlan rooms={treatmentRooms} />
           </div>
         </div>
       </section>
@@ -110,10 +107,10 @@ export default function TreatmentRoomsPage() {
             </ul>
           </div>
           <div>
-            <SectionHeading eyebrow="Being confirmed" title="Room-by-room specifics" />
+            <SectionHeading eyebrow="Ask us" title="Room-by-room specifics" />
             <p className="text-stone">
-              These practical details vary by room and are confirmed as fit-out completes. Ask
-              about any of them in your enquiry and we&apos;ll tell you where things stand:
+              These practical details vary from room to room. Ask about any of them in your
+              enquiry, or see for yourself at a viewing:
             </p>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">
               {[
@@ -121,13 +118,12 @@ export default function TreatmentRoomsPage() {
                 "Treatment couch provision",
                 "Storage for your equipment",
                 "Sound privacy rating",
-                "Natural light per room",
                 "Ventilation / climate control",
                 "Step-free access",
                 "Access hours for clients",
               ].map((i) => (
                 <li key={i} className="flex items-center justify-between gap-2 border border-dashed border-line bg-paper px-3.5 py-2.5 text-stone">
-                  {i} <Tbc>TBC</Tbc>
+                  {i} <Tbc />
                 </li>
               ))}
             </ul>
@@ -139,7 +135,7 @@ export default function TreatmentRoomsPage() {
       <section className="bg-white">
         <div className="mx-auto max-w-7xl border-y border-line px-4 py-16 sm:px-6">
           <SectionHeading eyebrow="Available" title="Treatment rooms" />
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
             {treatmentRooms.map((r) => (
               <RoomCard key={r.id} room={r} />
             ))}

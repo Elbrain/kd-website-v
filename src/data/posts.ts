@@ -42,7 +42,7 @@ export const posts: Post[] = [
     metaDescription:
       "Looking for a menopause personal trainer in Blackheath? Strength-led one-to-one coaching with Karolina in a completely private studio. Free 30-minute intro.",
     datePublished: "2026-11-12",
-    dateModified: "2026-11-12",
+    dateModified: "2026-12-02",
     readingMinutes: 6,
     excerpt:
       "Strength-led one-to-one training for perimenopause, menopause and the years after, in a completely private Blackheath studio: how it works, what to expect and prices.",
@@ -124,7 +124,7 @@ export const posts: Post[] = [
       {
         h2: "Prices and how to start",
         paragraphs: [
-          "Perimenopause training is £80 for a single session, and a five-session block is £400. Longer blocks bring the price down: £600 for eight (£75 a session) and £700 for ten (£70 a session). All prices are [published on our pricing page](/pricing-plans/).",
+          "Perimenopause training is £85 for a single session, and a five-session block is £425. Longer blocks bring the price down: £640 for eight (£80 a session) and £750 for ten (£75 a session). All prices are [published on our pricing page](/pricing-plans/).",
           "The studio is at 35 Montpelier Vale, in the heart of Blackheath Village, with clients coming in from Greenwich, Lewisham, Lee and across south-east London; directions are on our [find us page](/location/). [Book your free 30-minute introductory session](/contact-us/), tell us how you are feeling and what you want to change, and we will show you how we would approach it, with no pressure and no obligation.",
         ],
       },
@@ -137,7 +137,7 @@ export const posts: Post[] = [
     metaDescription:
       "Looking for a female personal trainer in Blackheath? One-to-one coaching with Karolina in a completely private studio, plus a full nutrition plan. Free intro.",
     datePublished: "2026-11-02",
-    dateModified: "2026-11-12",
+    dateModified: "2026-12-02",
     readingMinutes: 4,
     excerpt:
       "One-to-one coaching with Karolina in a completely private Blackheath studio: what it involves, perimenopause support, a full nutrition plan and prices.",
@@ -202,7 +202,7 @@ export const posts: Post[] = [
       {
         h2: "Training with a friend, sister or mum",
         paragraphs: [
-          "If you would rather not train alone, [couples training](/couples-training/) works for any pair, not just partners. Two individual programmes run inside one private session, at a lower cost per person: £100 for the two of you, or £45 each per session on a ten-session block.",
+          "If you would rather not train alone, [couples training](/couples-training/) works for any pair, not just partners. Two individual programmes run inside one private session, at a lower cost per person: £105 for the two of you, or £47.50 each per session on a ten-session block.",
           "It is a good way to keep each other turning up, and you don't need to be at the same level: a complete beginner can train alongside someone more experienced, because each of you follows your own programme.",
         ],
       },
@@ -216,7 +216,7 @@ export const posts: Post[] = [
       {
         h2: "Prices and how to book",
         paragraphs: [
-          "A single one-to-one session is £80, and a five-session block is £400. Longer blocks bring the price down: £600 for eight (£75 a session) and £700 for ten (£70 a session). All prices are [published on our pricing page](/pricing-plans/).",
+          "A single one-to-one session is £85, and a five-session block is £425. Longer blocks bring the price down: £640 for eight (£80 a session) and £750 for ten (£75 a session). All prices are [published on our pricing page](/pricing-plans/).",
           "The studio is at 35 Montpelier Vale, in the heart of Blackheath Village, with clients coming in from Greenwich, Lewisham, Lee and across south-east London. [Book your free 30-minute introductory session](/contact-us/) and meet Karolina before you decide anything.",
         ],
       },
@@ -232,7 +232,7 @@ export const posts: Post[] = [
     metaDescription:
       "Weight loss personal training in Blackheath: a private studio, strength-led training, a full nutrition plan and no crash promises. Free 30-minute intro.",
     datePublished: "2026-10-31",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-02",
     readingMinutes: 5,
     excerpt:
       "Strength-led training in a completely private Blackheath studio, a full nutrition plan and no crash-diet promises. How weight loss training with us works.",
@@ -307,7 +307,7 @@ export const posts: Post[] = [
       {
         h2: "What it costs and how to start",
         paragraphs: [
-          "A single one-to-one session is £80, and a five-session block is £400. Longer blocks bring the price down: £600 for eight (£75 a session) and £700 for ten (£70 a session). If you would rather do it with a partner or friend, [couples training](/blackheath-couples-personal-training/) is £100 for the two of you, or £45 each per session on a ten-session block. Everything is [published on our pricing page](/pricing-plans/), and our [guide to personal trainer costs in Blackheath](/blackheath-personal-trainer-cost/) explains how to compare value.",
+          "A single one-to-one session is £85, and a five-session block is £425. Longer blocks bring the price down: £640 for eight (£80 a session) and £750 for ten (£75 a session). If you would rather do it with a partner or friend, [couples training](/blackheath-couples-personal-training/) is £105 for the two of you, or £47.50 each per session on a ten-session block. Everything is [published on our pricing page](/pricing-plans/), and our [guide to personal trainer costs in Blackheath](/blackheath-personal-trainer-cost/) explains how to compare value.",
           "The studio is at 35 Montpelier Vale, three minutes' walk from Blackheath station, with clients coming in from Greenwich, Lewisham, Lee and across south-east London. [Book your free 30-minute introductory session](/contact-us/), tell us what you want to change, and we will show you how we would approach it, with no pressure and no obligation.",
         ],
       },
@@ -318,9 +318,9 @@ export const posts: Post[] = [
     title: "Blackheath Personal Training Prices: How Much Does a Personal Trainer Cost in 2026?",
     metaTitle: "Blackheath Personal Trainer Cost: Real 2026 Prices | KD",
     metaDescription:
-      "Personal trainer cost in Blackheath: £80 a session, £70 a session on a block of ten, couples from £45 each. Our published prices and how to compare value.",
+      "Personal trainer cost in Blackheath: £85 a session, £75 a session on a block of ten, couples from £47.50 each. Our published prices and how to compare value.",
     datePublished: "2026-10-11",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-02",
     readingMinutes: 6,
     excerpt:
       "What personal training really costs in Blackheath: our published prices, what drives PT rates, the hidden costs of the cheaper route and how to compare value fairly.",
@@ -328,19 +328,19 @@ export const posts: Post[] = [
     sections: [
       {
         paragraphs: [
-          "How much does a personal trainer cost in Blackheath? At KD Personal Training, our private studio in Blackheath village, a single one-to-one session is £80, a ten-session block brings that down to £70 a session, and couples training is £100 for the two of you — from £45 each per session on a ten-session block. Your first 30 minutes are free.",
+          "How much does a personal trainer cost in Blackheath? At KD Personal Training, our private studio in Blackheath village, a single one-to-one session is £85, a ten-session block brings that down to £75 a session, and couples training is £105 for the two of you — from £47.50 each per session on a ten-session block. Your first 30 minutes are free.",
           "Those are our actual published prices, listed in full on our [pricing page](/pricing-plans/), not directory estimates. Below we explain how they compare with published London ranges, what drives personal training prices, the costs hidden behind a cheaper rate, and how to compare value fairly.",
         ],
       },
       {
         h2: "What personal training costs at KD, line by line",
         paragraphs: [
-          "Every price is per session unless stated, and there is no gym membership to pay on top: the studio has no members, only clients. The five-session block costs the same £80 a session as paying as you go; the per-session price drops on the eight- and ten-session blocks. For session length, block validity and payment options, contact us and we will talk you through it.",
+          "Every price is per session unless stated, and there is no gym membership to pay on top: the studio has no members, only clients. The five-session block costs the same £85 a session as paying as you go; the per-session price drops on the eight- and ten-session blocks. For session length, block validity and payment options, contact us and we will talk you through it.",
         ],
         list: [
-          "[1-to-1 training](/1-to-1-training/): £80 a session. Blocks are £400 for five, £600 for eight (£75 a session) and £700 for ten (£70 a session).",
-          "Couples training: £100 a session for both of you, so £50 each. Blocks are £500 for five, £760 for eight (£95 a session, £47.50 each) and £900 for ten (£90 a session, £45 each).",
-          "Sport rehabilitation, Fitness for 50+ and perimenopause training: the same prices as 1-to-1, from £80 a session down to £70 on a ten-session block.",
+          "[1-to-1 training](/1-to-1-training/): £85 a session. Blocks are £425 for five, £640 for eight (£80 a session) and £750 for ten (£75 a session).",
+          "Couples training: £105 a session for both of you, so £52.50 each. Blocks are £525 for five, £800 for eight (£100 a session, £50 each) and £950 for ten (£95 a session, £47.50 each).",
+          "Sport rehabilitation, Fitness for 50+ and perimenopause training: the same prices as 1-to-1, from £85 a session down to £75 on a ten-session block.",
           "Movement & Pain Consultation: £300 for a one-off private session of up to two hours, including a personalised written exercise programme.",
           "Introductory session: a free 30 minutes for every new client.",
         ],
@@ -349,7 +349,7 @@ export const posts: Post[] = [
         h2: "How much does a personal trainer cost in Blackheath compared with London?",
         paragraphs: [
           "There is no official price list for London personal training. Published pricing guides, mostly from trainer marketplaces and personal training course providers, put a one-to-one hour in London at roughly £40 to £100, with central London at the upper end and some guides quoting up to £150. One large trainer marketplace puts south London at about £50 to £70 an hour. One training provider points out that there is no credible, openly sourced survey of what UK personal trainers charge, so treat every range as a rough guide.",
-          "So our £80 single session sits above that south London estimate and within the wider London range, and £70 on a ten-session block sits at the top of the south London figure. Guides mix hourly and per-session figures, so when you compare quotes, check exactly what each one includes. The rest of this guide is about what the difference pays for.",
+          "So our £85 single session sits above that south London estimate and within the wider London range, and £75 on a ten-session block sits just above the top of the south London figure. Guides mix hourly and per-session figures, so when you compare quotes, check exactly what each one includes. The rest of this guide is about what the difference pays for.",
         ],
       },
       {
@@ -376,8 +376,8 @@ export const posts: Post[] = [
         list: [
           "Cost per session that actually happens. A cheap block you abandon after three weeks is poor value at any price. Convenience and accountability decide how many sessions you really attend, and a studio by Blackheath station is easier to fit before work, after the school run or on a lunch break.",
           "Cost per week, not per hour. Most of our clients train with us one to three times a week, so price the frequency you will realistically keep up.",
-          "Blocks against pay-as-you-go. Ten sessions on a block cost £700, against £800 paid one at a time. If you will train regularly, the eight- and ten-session blocks are the better value.",
-          "Training as a couple. On a ten-session block, couples training works out at £45 each per session, against £70 a session on a ten-session 1-to-1 block. If a partner or friend wants to train too, [couples training](/couples-training/) is the lowest per-person price on our list.",
+          "Blocks against pay-as-you-go. Ten sessions on a block cost £750, against £850 paid one at a time. If you will train regularly, the eight- and ten-session blocks are the better value.",
+          "Training as a couple. On a ten-session block, couples training works out at £47.50 each per session, against £75 a session on a ten-session 1-to-1 block. If a partner or friend wants to train too, [couples training](/couples-training/) is the lowest per-person price on our list.",
         ],
       },
       {
@@ -494,7 +494,7 @@ export const posts: Post[] = [
     metaDescription:
       "Getting back into exercise after a long break in Blackheath? A sensible first month, the mistakes to avoid and why a private studio helps. Free 30-min intro.",
     datePublished: "2026-10-11",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-02",
     readingMinutes: 6,
     excerpt:
       "Restarting after years away can feel harder than starting. How to avoid the week-one mistakes and build a first month that sticks, in a private Blackheath studio.",
@@ -570,7 +570,7 @@ export const posts: Post[] = [
         h2: "How to take the first step",
         paragraphs: [
           "The studio is at 35 Montpelier Vale, in the heart of Blackheath village and three minutes' walk from Blackheath station, which makes it easy to fit in before work, after the school run or on a lunch break. Sessions are by appointment, so contact us for current availability. Clients come to us from Greenwich, Lewisham, Lee and right across south-east London.",
-          "Your first 30 minutes are free. [Book your free introductory session](/contact-us/), tell us how long it has been, and we will plan a restart around the life you have now. If you would like to read more first, see how [one-to-one personal training in Blackheath](/1-to-1-training/) works, or check [our published prices](/pricing-plans/): single sessions are £80, with lower per-session prices on 8- and 10-session blocks.",
+          "Your first 30 minutes are free. [Book your free introductory session](/contact-us/), tell us how long it has been, and we will plan a restart around the life you have now. If you would like to read more first, see how [one-to-one personal training in Blackheath](/1-to-1-training/) works, or check [our published prices](/pricing-plans/): single sessions are £85, with lower per-session prices on 8- and 10-session blocks.",
         ],
       },
     ],
@@ -582,7 +582,7 @@ export const posts: Post[] = [
     metaDescription:
       "Looking for a personal trainer for over-50s near Greenwich? A private 1-to-1 studio just up the hill in Blackheath village. Your first 30 minutes are free.",
     datePublished: "2026-10-11",
-    dateModified: "2026-11-12",
+    dateModified: "2026-12-02",
     readingMinutes: 5,
     excerpt:
       "A private studio for Greenwich's over-50s and over-60s, just up the hill in Blackheath village: strength, balance and confidence, with nobody watching.",
@@ -658,7 +658,7 @@ export const posts: Post[] = [
       {
         h2: "Start with a free 30-minute introductory session",
         paragraphs: [
-          "Every new client starts with a free 30-minute introductory session. We'll talk through your goals, take a gentle look at how you move and show you the studio, with no pressure and no obligation. After that, Fitness for 50+ sessions are £80 each, £75 per session on an eight-session block or £70 per session on a ten-session block; the full list is on our [pricing page](/pricing-plans/).",
+          "Every new client starts with a free 30-minute introductory session. We'll talk through your goals, take a gentle look at how you move and show you the studio, with no pressure and no obligation. After that, Fitness for 50+ sessions are £85 each, £80 per session on an eight-session block or £75 per session on a ten-session block; the full list is on our [pricing page](/pricing-plans/).",
           "If you live in Greenwich and have been putting off the gym for years, this is the low-stakes way to find out whether a private studio suits you. [Book your free introductory session](/contact-us/) and we'll find a time that works.",
         ],
       },
@@ -672,9 +672,9 @@ export const posts: Post[] = [
     title: "Blackheath Couples Personal Training: Train Together, Not Identically",
     metaTitle: "Blackheath Couples Personal Training | KD",
     metaDescription:
-      "Couples personal training in Blackheath: two individual programmes inside one private session, from £45 each. How it works when you're at different levels.",
+      "Couples personal training in Blackheath: two individual programmes in one private session, from £47.50 each — even at different fitness levels.",
     datePublished: "2026-09-21",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-02",
     readingMinutes: 6,
     excerpt:
       "Two people, two programmes, one private studio — and a lower cost per person than training alone. How couples training actually works in Blackheath.",
@@ -710,8 +710,8 @@ export const posts: Post[] = [
       {
         h2: "What it costs — and why it is cheaper each",
         paragraphs: [
-          "A couples session is £100 and that price covers both of you, which works out at £50 each — already less per person than an £80 one-to-one session. Blocks bring it down further: five sessions for £500, eight for £760, or ten for £900, which is £45 each per session.",
-          "Put side by side: ten sessions of individual [1-to-1 training](/1-to-1-training/) is £70 each per session; ten couples sessions is £45 each. You are paying less per person and getting a coach who knows both of you, your schedules and the excuses you make for each other. Everything is [published openly on our pricing page](/pricing-plans/).",
+          "A couples session is £105 and that price covers both of you, which works out at £52.50 each — already much less per person than an £85 one-to-one session. A five-session block is £525, and longer blocks bring it down further: eight sessions for £800, or ten for £950, which is £47.50 each per session.",
+          "Put side by side: ten sessions of individual [1-to-1 training](/1-to-1-training/) is £75 each per session; ten couples sessions is £47.50 each. You are paying less per person and getting a coach who knows both of you, your schedules and the excuses you make for each other. Everything is [published openly on our pricing page](/pricing-plans/).",
         ],
       },
       {
@@ -744,7 +744,7 @@ export const posts: Post[] = [
     metaDescription:
       "What a private gym actually is: one client at a time, the whole floor and a dedicated coach. How it differs from commercial and boutique gyms.",
     datePublished: "2026-09-16",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-02",
     readingMinutes: 6,
     excerpt:
       "No members, no queues, no audience — just you, a coach and the whole floor. Here's what a private gym actually is, and who it genuinely suits.",
@@ -805,7 +805,7 @@ export const posts: Post[] = [
       {
         h2: "What it costs — honestly",
         paragraphs: [
-          "Per hour, private training costs more than a monthly membership; that is not a comparison worth pretending about. A chain membership can be under £25 a month. A coached one-to-one session with us is £80, with blocks of five, eight or ten sessions bringing the per-session price down — all [published openly on our pricing page](/pricing-plans/).",
+          "Per hour, private training costs more than a monthly membership; that is not a comparison worth pretending about. A chain membership can be under £25 a month. A coached one-to-one session with us is £85, with blocks of five, eight or ten sessions bringing the per-session price down — all [published openly on our pricing page](/pricing-plans/).",
           "The fairer comparison is cost per result. A cheap membership you use twice in January costs infinitely more per outcome than eight coached sessions that actually change how you train. Which of those you are is the only question that matters here.",
         ],
       },

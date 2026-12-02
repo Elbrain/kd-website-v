@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { services } from "@/data/services";
-import { rentalModelLabels, type RentalModel } from "@/data/rooms";
+import { formatArea, rooms } from "@/data/rooms";
 
 type Mode = "pt" | "rooms";
 
@@ -183,7 +183,7 @@ export function EnquiryForm({ mode: initialMode = "pt" }: { mode?: Mode }) {
               id="r-profession"
               name="profession"
               required
-              placeholder="e.g. physiotherapist, counsellor"
+              placeholder="e.g. physiotherapist, beauty therapist"
               className={inputCls}
             />
           </div>
@@ -192,35 +192,32 @@ export function EnquiryForm({ mode: initialMode = "pt" }: { mode?: Mode }) {
               Type of room required
             </label>
             <select id="r-roomtype" name="roomType" className={inputCls} defaultValue="treatment">
-              <option value="treatment">Treatment / therapy room</option>
+              <option value="treatment">Treatment / massage room</option>
+              <option value="beauty">Beauty room</option>
               <option value="office">Office room</option>
               <option value="unsure">Not sure yet</option>
             </select>
           </div>
           <div>
-            <label htmlFor="r-frequency" className={labelCls}>
-              How often would you use it?
+            <label htmlFor="r-room" className={labelCls}>
+              Preferred room
             </label>
-            <select id="r-frequency" name="frequency" className={inputCls} defaultValue="">
-              <option value="">Not sure yet</option>
-              {(Object.keys(rentalModelLabels) as RentalModel[]).map((k) => (
-                <option key={k} value={k}>
-                  {rentalModelLabels[k]}
-                </option>
-              ))}
+            <select id="r-room" name="preferredRoom" className={inputCls} defaultValue="">
+              <option value="">No preference</option>
+              {rooms
+                .filter((r) => r.status === "available")
+                .map((r) => (
+                  <option key={r.id} value={r.name}>
+                    {r.name} · {formatArea(r.sizeSqm)} · {r.floor.toLowerCase()}
+                  </option>
+                ))}
             </select>
-          </div>
-          <div>
-            <label htmlFor="r-days" className={labelCls}>
-              Preferred days
-            </label>
-            <input id="r-days" name="preferredDays" placeholder="e.g. Mondays and Thursdays" className={inputCls} />
           </div>
           <div>
             <label htmlFor="r-start" className={labelCls}>
               Desired start date
             </label>
-            <input id="r-start" name="startDate" placeholder="e.g. from September" className={inputCls} />
+            <input id="r-start" name="startDate" placeholder="e.g. from January" className={inputCls} />
           </div>
           <div className="sm:col-span-2">
             <label htmlFor="r-use" className={labelCls}>

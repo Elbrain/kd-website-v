@@ -147,11 +147,11 @@ export default function GymPage() {
             <Reveal>
               <p className="eyebrow eyebrow-rule mb-4 text-euca">Also in the building</p>
               <h2 className="display text-2xl text-ink sm:text-3xl">
-                Treatment &amp; office rooms for professionals
+                Treatment &amp; beauty rooms to rent
               </h2>
               <p className="mt-3 max-w-2xl text-stone">
-                Private, presentable rooms for practitioners and independent professionals —
-                operated alongside the gym, with the same standards.
+                Private rooms for physiotherapists, massage therapists and beauty therapists —
+                let full-time at competitive rents, alongside the gym and kept to the same standards.
               </p>
             </Reveal>
             <Reveal delay={120}>

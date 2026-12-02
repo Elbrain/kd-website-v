@@ -21,7 +21,7 @@ export const serviceFaqs: Record<string, Faq[]> = {
     },
     {
       q: "What does it cost?",
-      a: "Single sessions are £80. A 5-session block is the same rate, and blocks of 8 or 10 sessions bring the per-session price down — see the pricing page for the full list. Your first 30-minute introductory session is free.",
+      a: "Single sessions are £85. A 5-session block is the same rate, and blocks of 8 or 10 sessions bring the per-session price down — see the pricing page for the full list. Your first 30-minute introductory session is free.",
     },
   ],
   "couples-training": [
@@ -35,7 +35,7 @@ export const serviceFaqs: Record<string, Faq[]> = {
     },
     {
       q: "Is couples training cheaper than two separate sessions?",
-      a: "Considerably. A couples session is £100 for both of you (from £45 each on a 10-session block), compared with £80 each for separate 1-to-1 sessions.",
+      a: "Considerably. A couples session is £105 for both of you (from £47.50 each on a 10-session block), compared with £85 each for separate 1-to-1 sessions.",
     },
   ],
   "sport-rehabilitation": [

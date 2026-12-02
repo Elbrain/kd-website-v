@@ -10,7 +10,7 @@ import { roomsIndexable } from "@/data/rooms";
  * search engines to ignore the field. Update a date here when you change that
  * page's copy, prices, address or structured data.
  */
-const SERVICES_UPDATED = "2026-11-12"; // services.ts / faqs.ts / pricing.ts / price schema
+const SERVICES_UPDATED = "2026-12-02"; // services.ts / faqs.ts / pricing.ts / price schema
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // The blog index changes whenever a post is published or revised.
@@ -20,26 +20,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   const staticPaths = [
-    { path: "/", priority: 1.0, updated: "2026-11-12" },
+    { path: "/", priority: 1.0, updated: "2026-12-02" },
     { path: "/personal-training/", priority: 0.9, updated: "2026-11-05" },
-    { path: "/gym/", priority: 0.8, updated: "2026-08-07" },
-    { path: "/gym-rent/", priority: 0.7, updated: "2026-11-05" },
-    { path: "/pricing-plans/", priority: 0.8, updated: "2026-08-07" },
+    { path: "/gym/", priority: 0.8, updated: "2026-12-02" },
+    { path: "/gym-rent/", priority: 0.7, updated: "2026-12-02" },
+    { path: "/pricing-plans/", priority: 0.8, updated: "2026-12-02" },
     { path: "/results/", priority: 0.6, updated: "2026-08-07" },
     { path: "/about-us/", priority: 0.7, updated: "2026-08-07" },
     { path: "/location/", priority: 0.6, updated: "2026-11-05" },
     { path: "/contact-us/", priority: 0.8, updated: "2026-11-05" },
     { path: "/blog/", priority: 0.6, updated: blogUpdated },
     { path: "/privacy-policy/", priority: 0.2, updated: "2026-08-07" },
-    { path: "/terms/", priority: 0.2, updated: "2026-08-07" },
+    { path: "/terms/", priority: 0.2, updated: "2026-12-02" },
     { path: "/cookie-policy/", priority: 0.2, updated: "2026-08-07" },
   ];
 
   const roomsPaths = roomsIndexable
     ? [
-        { path: "/rooms-to-rent/", priority: 0.9, updated: "2026-11-05" },
-        { path: "/rooms-to-rent/treatment-rooms/", priority: 0.8, updated: "2026-08-07" },
-        { path: "/rooms-to-rent/office-rooms/", priority: 0.8, updated: "2026-08-07" },
+        { path: "/rooms-to-rent/", priority: 0.9, updated: "2026-12-02" },
+        { path: "/rooms-to-rent/treatment-rooms/", priority: 0.8, updated: "2026-12-02" },
+        { path: "/rooms-to-rent/office-rooms/", priority: 0.8, updated: "2026-12-02" },
       ]
     : [];
 

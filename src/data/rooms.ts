@@ -1,18 +1,17 @@
 /**
  * Rooms-to-rent data — the single source for the rooms section.
  *
- * IMPORTANT: room specifics for the new premises are NOT yet confirmed.
- * Every room below is a representative template with confirmed: false.
- * Unconfirmed rooms render with a "specification to be confirmed" badge,
- * never show invented sizes/prices, and are excluded from structured data.
+ * Room specs confirmed by the owner on 2 December 2026, once the building at
+ * 35 Montpelier Vale opened: floor area, floor, natural light and that every
+ * room is let full-time only. Still unpublished (rendered as "on request",
+ * never invented): exact wall lengths, prices, furniture and building
+ * amenities. Rooms are excluded from structured data (no published prices).
  *
- * When the owner confirms details (TODO_CONFIRM_ROOM_COUNT,
- * TODO_CONFIRM_ROOM_SPECS, TODO_CONFIRM_ROOM_PRICING), replace the templates
- * with real rooms and set confirmed: true.
+ * Status: "available" now; switch a room to "let" once it is rented out.
  */
 
 export type RoomType = "treatment" | "office" | "flex";
-export type RoomStatus = "available" | "waitlist" | "occupied" | "tbc";
+export type RoomStatus = "available" | "let" | "waitlist" | "tbc";
 
 export type RentalModel =
   | "hourly"
@@ -33,106 +32,103 @@ export const rentalModelLabels: Record<RentalModel, string> = {
   "office-licence": "Office licence",
 };
 
-/** Which models the business will actually offer — TODO_CONFIRM_RENTAL_MODELS. */
-export const rentalModelsConfirmed = false;
-
 export interface Room {
   id: string;
   name: string;
   type: RoomType;
   status: RoomStatus;
   summary: string;
-  /** null = TODO_CONFIRM_ROOM_SPECS — renders as "to be confirmed" */
-  sizeSqm: number | null;
-  floor: string | null;
-  capacity: string | null;
-  furniture: string[];
-  facilities: string[];
-  naturalLight: string | null;
-  accessibility: string | null;
-  availabilityNote: string;
+  /** Floor area in m² (owner-confirmed). */
+  sizeSqm: number;
+  /**
+   * Exact internal dimensions in metres, when the owner supplies them. Until
+   * then the floor plan is drawn to the confirmed floor area with an
+   * indicative shape, and the caption says so.
+   */
+  widthM?: number;
+  depthM?: number;
+  floor: string;
+  naturalLight: boolean;
   rentalModels: RentalModel[];
-  /** null = TODO_CONFIRM_ROOM_PRICING — renders as "pricing on application" */
+  /** null → renders as "Pricing on application" */
   priceNote: string | null;
   images: string[]; // filenames under /public/images/rooms/ once real photos exist
-  confirmed: boolean;
 }
 
 export const rooms: Room[] = [
   {
-    id: "treatment-a",
-    name: "Treatment Room A",
+    id: "room-a",
+    name: "Room A",
     type: "treatment",
-    status: "waitlist",
+    status: "available",
     summary:
-      "A private treatment room suited to hands-on practitioners — physiotherapy, sports therapy, massage and similar disciplines.",
-    sizeSqm: null,
-    floor: null,
-    capacity: "Practitioner + 1–2 clients",
-    furniture: ["Treatment couch (planned — to be confirmed)"],
-    facilities: ["Wi-Fi (planned — to be confirmed)"],
-    naturalLight: null,
-    accessibility: null,
-    availabilityNote: "Enquire for current availability and to arrange a viewing.",
-    rentalModels: ["hourly", "half-day", "fixed-weekly", "part-time-monthly", "full-time"],
+      "A private ground-floor treatment room, ideal for physiotherapy, sports massage and massage therapy.",
+    sizeSqm: 12.6,
+    floor: "Ground floor",
+    naturalLight: true,
+    rentalModels: ["full-time"],
     priceNote: null,
     images: [],
-    confirmed: false,
   },
   {
-    id: "consultation-b",
-    name: "Consultation Room B",
+    id: "room-b",
+    name: "Room B",
     type: "treatment",
-    status: "waitlist",
+    status: "available",
     summary:
-      "A quieter consultation-style room suited to talking therapies, nutrition consultations and coaching.",
-    sizeSqm: null,
-    floor: null,
-    capacity: "Practitioner + 1–2 clients",
-    furniture: ["Desk and chairs (planned — to be confirmed)"],
-    facilities: ["Wi-Fi (planned — to be confirmed)"],
-    naturalLight: null,
-    accessibility: null,
-    availabilityNote: "Enquire for current availability and to arrange a viewing.",
-    rentalModels: ["hourly", "half-day", "fixed-weekly", "part-time-monthly"],
+      "The largest room: a private ground-floor space for physiotherapy, massage or a beauty treatment room.",
+    sizeSqm: 16,
+    floor: "Ground floor",
+    naturalLight: true,
+    rentalModels: ["full-time"],
     priceNote: null,
     images: [],
-    confirmed: false,
   },
   {
-    id: "office-c",
-    name: "Office Room C",
-    type: "office",
-    status: "waitlist",
+    id: "room-c",
+    name: "Room C",
+    type: "flex",
+    status: "available",
     summary:
-      "A private office room for an independent professional or small business that needs a quiet, presentable base.",
-    sizeSqm: null,
-    floor: null,
-    capacity: "1–3 desks (to be confirmed)",
-    furniture: ["Desk and chairs (planned — to be confirmed)"],
-    facilities: ["Wi-Fi (planned — to be confirmed)"],
-    naturalLight: null,
-    accessibility: null,
-    availabilityNote: "Enquire for current availability and terms.",
-    rentalModels: ["part-time-monthly", "full-time", "office-licence"],
+      "A first-floor room with natural light, suited to massage or beauty treatments — or a quiet private office.",
+    sizeSqm: 15,
+    floor: "First floor",
+    naturalLight: true,
+    rentalModels: ["full-time"],
     priceNote: null,
     images: [],
-    confirmed: false,
   },
 ];
+
+/** "12.6 m²" / "16 m²" */
+export const formatArea = (n: number) => `${Number.isInteger(n) ? n : n.toFixed(1)} m²`;
+
+/** Rooms for the treatment-rooms page ("flex" rooms appear on both pages). */
+export const treatmentRooms = () => rooms.filter((r) => r.type !== "office");
+/** Rooms for the office-rooms page. */
+export const officeRooms = () => rooms.filter((r) => r.type !== "treatment");
+
+/** Floors in plan order (ground first), derived from the room list. */
+export function roomFloors(list: Room[] = rooms): { floor: string; rooms: Room[] }[] {
+  const order = ["Ground floor", "First floor", "Second floor"];
+  const floors = [...new Set(list.map((r) => r.floor))].sort(
+    (a, b) => order.indexOf(a) - order.indexOf(b),
+  );
+  return floors.map((floor) => ({ floor, rooms: list.filter((r) => r.floor === floor) }));
+}
 
 export interface Amenity {
   id: string;
   label: string;
-  confirmed: boolean; // false → shown under "Planned — to be confirmed"
+  confirmed: boolean; // false → listed under "Ask us about", never as fact
 }
 
 /**
- * Building amenities — ALL unconfirmed until TODO_CONFIRM_BUILDING_AMENITIES
- * resolves. The UI separates confirmed facts from planned features; nothing
- * unconfirmed is presented as fact.
+ * Building amenities — only owner-confirmed items are presented as fact; the
+ * rest are listed as questions to raise on enquiry (TODO_CONFIRM_BUILDING_AMENITIES).
  */
 export const amenities: Amenity[] = [
+  { id: "light", label: "Natural light in every room", confirmed: true },
   { id: "waiting", label: "Reception / waiting area", confirmed: false },
   { id: "wifi", label: "Wi-Fi", confirmed: false },
   { id: "utilities", label: "Utilities included", confirmed: false },
@@ -156,11 +152,19 @@ export interface RoomFaq {
 export const roomFaqs: RoomFaq[] = [
   {
     q: "Which professionals can rent a room?",
-    a: "Rooms are aimed at independent practitioners — for example physiotherapists, sports and massage therapists, osteopaths, nutritionists, counsellors and coaches — and at selected professional office users. Suitability is assessed individually for every applicant and depends on the nature of your business, so please tell us what you do when you enquire.",
+    a: "The rooms are mainly let to physiotherapists, sports and massage therapists and beauty therapists, and they also suit osteopaths, chiropractors and other hands-on wellness practitioners. Room C on the first floor also works as a quiet private office. Suitability is assessed individually for every applicant, so please tell us what you do when you enquire.",
+  },
+  {
+    q: "How much is the rent?",
+    a: "Rents are competitive for Blackheath and depend on the room. We quote them on application, and set out exactly what's included in writing before you commit.",
+  },
+  {
+    q: "How big are the rooms?",
+    a: "Room A is 12.6 m² and Room B is 16 m², both on the ground floor; Room C is 15 m² on the first floor. Every room has natural light.",
   },
   {
     q: "Are rooms available by the hour?",
-    a: "We offer flexible arrangements, from regular weekly slots through to part-time and full-time use. Which rental models suit which room — and pricing — are confirmed directly when you enquire.",
+    a: "No. All three rooms are let on a full-time basis only, so the room is yours alone rather than shared on a rota. Personal trainers who need hourly space can hire the private gym by the hour instead.",
   },
   {
     q: "How do I arrange a viewing?",
