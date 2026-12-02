@@ -5,6 +5,10 @@
  * Monster G9 rig, red/black tiles, fireplace, mirror wall). Alt text may say
  * "the KD studio" only for these.
  *
+ * "premises" provenance = owner-supplied photography of the gym at
+ * 35 Montpelier Vale (December 2026, once open). Alt text may call these
+ * "the KD private gym".
+ *
  * "owner-published" provenance = imagery published on the owner's current
  * website whose licence the owner holds; used as illustrative training
  * imagery with generic alt text — never presented as the KD premises.
@@ -20,7 +24,12 @@ export interface SiteImage {
    * "concept" = owner-supplied visualisation of the future premises — always
    * captioned as a concept, never presented as a photograph of the building.
    */
-  provenance: "studio" | "owner-published" | "concept";
+  provenance: "studio" | "owner-published" | "concept" | "premises";
+}
+
+/** A gym photo with a short gallery caption. */
+export interface GymPhoto extends SiteImage {
+  caption: string;
 }
 
 export const images = {
@@ -137,6 +146,63 @@ export const images = {
     provenance: "owner-published",
   },
 } satisfies Record<string, SiteImage>;
+
+/**
+ * The gym at 35 Montpelier Vale — owner-supplied photos (Dec 2026). Order is
+ * the gallery order on /gym/.
+ */
+export const gymPhotos = {
+  wide: {
+    src: "/images/gym/gym-wide.webp",
+    width: 1672,
+    height: 941,
+    alt: "Wide view of the KD private gym in Blackheath — skylights, mirror walls, oak storage, the rig and a dumbbell rack",
+    caption: "The training floor",
+    provenance: "premises",
+  },
+  rig: {
+    src: "/images/gym/gym-rig-and-mirrors.webp",
+    width: 1672,
+    height: 941,
+    alt: "Power rack and smith machine rig with cable pulleys and an adjustable bench, beside a mirror wall and a row of kettlebells",
+    caption: "Rig, bench and mirror wall",
+    provenance: "premises",
+  },
+  fullLength: {
+    src: "/images/gym/gym-full-length.webp",
+    width: 1672,
+    height: 941,
+    alt: "The full length of the KD private gym — oak storage, mirror wall, the rig at the far end, dumbbells, treadmill and air bike under two skylights",
+    caption: "The full length of the gym",
+    provenance: "premises",
+  },
+  cardio: {
+    src: "/images/gym/gym-cardio-corner.webp",
+    width: 1672,
+    height: 941,
+    alt: "Cardio corner of the KD gym — hex dumbbell rack, treadmill, air bike and a WaterRower rowing machine against a wood-slat wall",
+    caption: "Cardio corner",
+    provenance: "premises",
+  },
+  overview: {
+    src: "/images/gym/gym-overview.webp",
+    width: 1672,
+    height: 941,
+    alt: "The KD private gym — mirror wall, rig and bench, kettlebells, dumbbell rack and air bike on a light wood floor",
+    caption: "Everything within arm's reach",
+    provenance: "premises",
+  },
+  evening: {
+    src: "/images/gym/gym-evening.webp",
+    width: 1672,
+    height: 940,
+    alt: "The KD private gym in the evening under warm lighting — rig, bench, kettlebells and dumbbells reflected in the mirror wall",
+    caption: "Evening sessions",
+    provenance: "premises",
+  },
+} satisfies Record<string, GymPhoto>;
+
+export const gymGallery: GymPhoto[] = Object.values(gymPhotos);
 
 /** Photo per service page hero. */
 export const serviceImages: Record<string, SiteImage> = {

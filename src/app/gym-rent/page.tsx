@@ -3,7 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { business } from "@/data/business";
 import { gymRentFaqs } from "@/data/faqs";
-import { images } from "@/data/images";
+import { gymPhotos } from "@/data/images";
 import { pageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SchemaScript } from "@/components/SchemaScript";
@@ -56,12 +56,12 @@ export default function GymRentPage() {
       <section className="relative overflow-hidden bg-ink">
         <div className="absolute inset-0">
           <Image
-            src={images.heroStudio.src}
+            src={gymPhotos.overview.src}
             alt=""
             fill
             priority
             sizes="100vw"
-            className="photo object-cover opacity-40"
+            className="object-cover opacity-50"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-ink/45" />
           <div className="grain absolute inset-0" />
@@ -109,11 +109,11 @@ export default function GymRentPage() {
             <Reveal>
               <div className="card-img relative aspect-[4/3] w-full overflow-hidden">
                 <Image
-                  src={images.studioDark.src}
-                  alt={images.studioDark.alt}
+                  src={gymPhotos.wide.src}
+                  alt={gymPhotos.wide.alt}
                   fill
                   sizes="(min-width: 1024px) 45vw, 100vw"
-                  className="photo object-cover"
+                  className="object-cover"
                 />
               </div>
             </Reveal>

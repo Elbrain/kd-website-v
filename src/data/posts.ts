@@ -32,6 +32,111 @@ export interface Post {
 
 export const posts: Post[] = [
   /* ============================================================
+   * NEW — December 2026
+   * Target: "personal trainer private gym" (GB 90/mo, KD 5) + "personal
+   * trainer with private gym", "private gym personal trainer",
+   * "personal training gym", "private personal training studio".
+   * ============================================================ */
+  {
+    slug: "personal-trainer-private-gym-blackheath",
+    title:
+      "Personal Trainer With a Private Gym in Blackheath: Inside the Gym and the Kit We Use",
+    metaTitle: "Personal Trainer With a Private Gym in Blackheath | KD",
+    metaDescription:
+      "A personal trainer with a private gym in Blackheath: a look around the room, the equipment we use and how a one-to-one session runs. Free 30-minute intro.",
+    datePublished: "2026-12-02",
+    dateModified: "2026-12-02",
+    readingMinutes: 5,
+    excerpt:
+      "What you actually get when your personal trainer has their own private gym: the room, the kit, and how an hour on it is spent.",
+    relatedServiceSlug: "1-to-1-training",
+    sections: [
+      {
+        h2: "Why it matters that your trainer has their own gym",
+        paragraphs: [
+          "Many personal trainers in London coach on someone else's floor: a commercial gym where they work around the members, or studio space rented by the hour. That can work, but the session bends to the room — waiting for a rack, moving to a quieter corner, dropping an exercise because the kit is in use.",
+          "When your trainer runs the gym, it works the other way round. The room is laid out around how coaching actually happens, the equipment is chosen for the programmes being written, and nobody else is booked in while you train. That is how KD works: Karolina coaches every session in our own private gym at 35 Montpelier Vale, three minutes' walk from Blackheath station. One client, or one couple, at a time — if the idea is unfamiliar, here is [what a private gym actually is](/what-is-a-private-gym/).",
+        ],
+      },
+      {
+        h2: "A walk around the room",
+        paragraphs: [
+          "It is a bright, uncluttered space rather than a sea of machines. Daylight comes in through skylights, full-length mirrors run along the walls, and a wood-slat feature wall closes off the far end. Small kit lives in a tall oak storage unit rather than on the floor, so the space you train in stays clear.",
+          "The mirrors are there for a reason. Seeing your own squat or hinge from the side is often the quickest way for a coaching cue to click: you hear \"chest up\", you see it happen, and the next rep is better. And because no one else is in the room, the only reflection is yours.",
+          "If you would like a look before you visit, there are photos of the room on [our gym page](/gym/).",
+        ],
+      },
+      {
+        h2: "The equipment, and what each piece is for",
+        paragraphs: ["Everything in the room earns its place. This is the kit you will use, and how we use it:"],
+        list: [
+          "Power rack and smith machine with cable pulleys — the centre of most sessions. Free-barbell squats and presses in the rack; the guided bar of the smith machine when you are learning a movement or working around a niggle; and the cable pulleys for rows, presses and rotational work for the back, shoulders and core.",
+          "Adjustable bench — flat or inclined for presses and rows, and a steady base for step-ups, split squats and supported exercises.",
+          "Olympic barbell and plates — for steady, progressive loading once your technique is ready for it, in small jumps rather than big leaps.",
+          "Hex dumbbells on a three-tier rack — single-arm and single-leg work, carries, and the simplest way to set a load at exactly where you are today.",
+          "Kettlebells, from light to heavy — swings, goblet squats, deadlifts and carries, and one of the best tools for learning to hinge at the hips.",
+          "Treadmill, air bike and WaterRower rowing machine — warm-ups, intervals and conditioning. The air bike and the rower are low-impact, so they suit joints that do not enjoy running.",
+          "Foam rollers, yoga blocks and a balance pad — mobility, balance and the gentler end of a warm-up or cool-down.",
+        ],
+      },
+      {
+        paragraphs: [
+          "What you will not find is a row of single-purpose machines. A rack, a cable system and free weights cover almost every movement pattern you need, and they let a programme progress from your first session to your fiftieth without outgrowing the room.",
+        ],
+      },
+      {
+        h2: "How an hour in the gym is spent",
+        paragraphs: [
+          "No two sessions are identical, because no two programmes are. But a typical [one-to-one session](/1-to-1-training/) follows a familiar shape:",
+        ],
+        list: [
+          "Warm-up — a few easy minutes on the rower or air bike, then mobility with the foam roller and bodyweight movements matched to the day's work.",
+          "Main strength work — one or two key lifts in the rack or on the smith machine, coached set by set, with the load adjusted to how you are moving today.",
+          "Supporting work — dumbbells, kettlebells and cables for the muscles that hold the main lifts together: upper back, glutes and core.",
+          "Conditioning, if your plan calls for it — short intervals on the air bike or rower, scaled to your fitness.",
+          "Cool-down and next steps — a little mobility, and a quick word on what to do between sessions.",
+        ],
+      },
+      {
+        paragraphs: [
+          "Because nothing is shared, switching exercise takes seconds. If a movement does not suit your shoulder today, an alternative is a few steps away and the session adapts rather than stalls. For the wider trade-offs, we have compared the two models in [private gym vs commercial gym](/private-gym-vs-commercial-gym/).",
+        ],
+      },
+      {
+        h2: "Who trains here",
+        paragraphs: [
+          "Our clients are rarely gym regulars. Most are people for whom a busy commercial floor never quite worked:",
+        ],
+        list: [
+          "Complete beginners who would rather learn without an audience.",
+          "People [getting back into exercise after a long break](/blackheath-getting-back-into-exercise/), who want a gentle, structured restart.",
+          "Adults [rebuilding strength in their 50s and beyond](/fitness-for-50/), where good technique and careful progression matter most.",
+          "Women training through [perimenopause and menopause](/perimenopause-training/), with strength work at the heart of the plan.",
+          "Couples and friends: [couples training](/couples-training/) runs two individual programmes inside one private session.",
+          "Anyone returning from injury, through [sport rehabilitation](/sport-rehabilitation/) sessions that work alongside the advice of their GP or physiotherapist.",
+        ],
+      },
+      {
+        paragraphs: [
+          "If you are a personal trainer yourself and want a private space for your own clients, the gym is also available to [hire by the hour](/gym-rent/).",
+        ],
+      },
+      {
+        h2: "What it costs",
+        paragraphs: [
+          "There is no membership — you pay for coached sessions only. A one-to-one session is £85, and blocks bring the price down to £75 a session on a block of ten. Couples training is £105 for the two of you, from £47.50 each per session on a ten-session block. Everything is [published on our pricing page](/pricing-plans/).",
+        ],
+      },
+      {
+        h2: "Come and see the gym: your first 30 minutes are free",
+        paragraphs: [
+          "Photos only tell you so much. Every new client starts with a [free 30-minute introductory session](/contact-us/): we talk through your goals and history, take a gentle look at how you move, and show you round the gym — no pressure and no obligation.",
+          "You will find us at 35 Montpelier Vale, in the heart of Blackheath village and three minutes' walk from the station — [directions are here](/location/). Clients join us from Greenwich, Lewisham, Lee and across south-east London. If training with a coach in a room that is entirely yours sounds like what has been missing, come and try it.",
+        ],
+      },
+    ],
+  },
+  /* ============================================================
    * NEW — November 2026
    * ============================================================ */
   {

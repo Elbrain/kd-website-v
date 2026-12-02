@@ -4,9 +4,11 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { business } from "@/data/business";
-import { images } from "@/data/images";
+import { gymPhotos, type SiteImage } from "@/data/images";
 
 interface Slide {
+  /** Backdrop photo of the gym — crossfades with the slide. */
+  photo: SiteImage;
   eyebrow: string;
   /** headline lines; a line marked {accent: true} renders in italic serif gold */
   lines: { text: string; accent?: boolean }[];
@@ -17,6 +19,7 @@ interface Slide {
 
 const slides: Slide[] = [
   {
+    photo: gymPhotos.wide,
     eyebrow: "Strength • Longevity • Confidence",
     lines: [{ text: "Private personal training" }, { text: "in Blackheath", accent: true }],
     sub: "Lose fat, build muscle, get stronger or come back from injury — one-to-one coaching in a completely private studio, built around you.",
@@ -24,6 +27,7 @@ const slides: Slide[] = [
     secondary: { label: "Explore training", href: "/personal-training/" },
   },
   {
+    photo: gymPhotos.cardio,
     eyebrow: "Fitness for 50+ · beginners welcome",
     lines: [{ text: "Stronger at 50," }, { text: "60 and beyond.", accent: true }],
     sub: "Strength, mobility and confidence — every exercise adapted to your level, in a private studio with nobody watching.",
@@ -31,6 +35,7 @@ const slides: Slide[] = [
     secondary: { label: "Free intro session", href: "/contact-us/" },
   },
   {
+    photo: gymPhotos.rig,
     eyebrow: "Couples training · two goals, one session",
     lines: [{ text: "Train together," }, { text: "pay less each.", accent: true }],
     sub: "Bring your partner or a friend: individual programmes inside a shared private session — and a lower price per person.",
@@ -49,10 +54,15 @@ const HOLD_MS = 8000;
 export function HeroSlider() {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
+  // Only the first backdrop loads with the page (it is the LCP image); the
+  // others are mounted a moment later so they don't compete for bandwidth.
+  const [backdropsReady, setBackdropsReady] = useState(false);
   const reducedMotion = useRef(false);
 
   useEffect(() => {
     reducedMotion.current = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const t = setTimeout(() => setBackdropsReady(true), 2500);
+    return () => clearTimeout(t);
   }, []);
 
   useEffect(() => {
@@ -81,14 +91,28 @@ export function HeroSlider() {
       {/* Backdrop — bright enough to read as a subject, dark scrim on the left
           keeps the copy fully legible */}
       <div aria-hidden className="absolute inset-0">
-        <Image
-          src={images.newGym.src}
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="hero-zoom photo-warm object-cover object-center opacity-90"
-        />
+        {slides.map((s, i) =>
+          i === 0 || backdropsReady ? (
+            <div
+              key={s.photo.src}
+              className={`absolute inset-0 transition-opacity duration-[1400ms] ease-out ${
+                i === index ? "opacity-100" : "opacity-0"
+              }`}
+            >
+              <Image
+                src={s.photo.src}
+                alt=""
+                fill
+                priority={i === 0}
+                sizes="100vw"
+                className="hero-zoom photo-warm object-cover object-center opacity-90"
+              />
+            </div>
+          ) : null,
+        )}
+        {/* Bright daylight photos: a light all-over veil plus the left scrim keep
+            the copy readable on every slide and screen width */}
+        <div className="absolute inset-0 bg-ink/35 lg:bg-ink/15" />
         <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/60 to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent" />
       </div>

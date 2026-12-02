@@ -356,6 +356,14 @@ body {
   pointer-events: none;
 }
 
+/* Swipe tracks (gym gallery): scrollable, but without a visible scrollbar */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 /* Blueprint pattern for rooms placeholders — intentional, architectural */
 .blueprint {
   background-color: var(--color-sand);

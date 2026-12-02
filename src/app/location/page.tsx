@@ -4,7 +4,7 @@ import { business, futureAddressConfirmed, isMoving } from "@/data/business";
 import { pageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Image from "next/image";
-import { images } from "@/data/images";
+import { gymPhotos } from "@/data/images";
 import { SchemaScript } from "@/components/SchemaScript";
 import { faqSchema } from "@/lib/schema";
 import { FaqList, SectionHeading, Tbc, TrialCta } from "@/components/ui";
@@ -190,11 +190,11 @@ export default function LocationPage() {
 
       <div className="relative h-44 w-full overflow-hidden sm:h-64">
         <Image
-          src={images.heroStudio.src}
-          alt={images.heroStudio.alt}
+          src={gymPhotos.fullLength.src}
+          alt={gymPhotos.fullLength.alt}
           fill
           sizes="100vw"
-          className="photo object-cover object-center"
+          className="object-cover object-center"
         />
         <div className="absolute inset-0 bg-ink/30" />
       </div>
